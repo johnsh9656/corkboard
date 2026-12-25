@@ -1,0 +1,1465 @@
+{
+  "events": [
+    {
+      "id": 4604,
+      "global_id": "mcintyrepac.ca?id=4604",
+      "global_id_lineage": [
+        "mcintyrepac.ca?id=4604"
+      ],
+      "author": "15",
+      "status": "publish",
+      "date": "2026-09-04 09:00:43",
+      "date_utc": "2026-09-04 13:00:43",
+      "modified": "2026-12-15 12:41:55",
+      "modified_utc": "2026-12-15 17:41:55",
+      "url": "https://mcintyrepac.ca/event/dreamer/",
+      "rest_url": "https://mcintyrepac.ca/wp-json/tribe/events/v1/events/4604",
+      "title": "DREAMER – The Authentic Supertramp Experience",
+      "description": "<p style=\"text-align: center;\"><strong>Experience the timeless music of Supertramp with DREAMER, an authentic tribute capturing the legendary band’s unmistakable sound and spirit</strong>.</p>\n<p style=\"text-align: center;\">Featuring an exceptional group of multi-instrumentalists, <strong>DREAMER</strong> faithfully recreates the intricate sounds and arrangements that made <strong>Supertramp</strong> iconic, including saxophone, clarinet, trombone, vintage keyboards, and the unmistakable Supertramp vocal sound.</p>\n<p style=\"text-align: center;\"><strong>Hand-picked</strong> for their incredible musicianship, the performers capture the spirit and musical complexity of the material associated with Supertramp’s legendary sound, including the <strong>era-defining</strong> work of <strong>Roger Hodgson</strong> and <strong>Rick Davies</strong>.</p>\n<p style=\"text-align: center;\">Complete with <strong>period-style costumes</strong> and <strong>stunning video projection</strong>, <strong>DREAMER</strong> takes audiences on a musical journey back in time to experience the sound, energy, and atmosphere of a classic Supertramp concert.</p>\n<p style=\"text-align: center;\"><strong>Proudly presented in support of Make-A-Wish® Canada</strong>, helping bring life-changing wishes to children with critical illnesses.</p>\n<p><iframe title=\"Dreamer - The Ultimate Supertramp Experience\" width=\"800\" height=\"450\" src=\"https://www.youtube.com/embed/H1mH1w86bV8?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></p>\n<hr />\n<p style=\"text-align: center;\"><strong>NOTE: The balcony is only accessible via stairs</strong></p>\n<p style=\"text-align: center;\"><strong>*ALL TICKETS ARE FINAL SALE AND NON-REFUNDABLE*</strong></p>",
+      "excerpt": "<p>Proudly presented in support of Make-A-Wish® Canada.</p>",
+      "slug": "dreamer",
+      "image": {
+        "url": "https://mcintyrepac.ca/wp-content/uploads/2026/08/DREAMER-HAMILTON1920-x-930-MAW.png",
+        "id": 4605,
+        "extension": "png",
+        "width": 1924,
+        "height": 928,
+        "filesize": 1775840,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 145,
+            "mime-type": "image/png",
+            "filesize": 62794,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/08/DREAMER-HAMILTON1920-x-930-MAW-300x145.png"
+          },
+          "large": {
+            "width": 1024,
+            "height": 494,
+            "mime-type": "image/png",
+            "filesize": 567490,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/08/DREAMER-HAMILTON1920-x-930-MAW-1024x494.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 35312,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/08/DREAMER-HAMILTON1920-x-930-MAW-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 370,
+            "mime-type": "image/png",
+            "filesize": 341791,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/08/DREAMER-HAMILTON1920-x-930-MAW-768x370.png"
+          },
+          "1536x1536": {
+            "width": 1536,
+            "height": 741,
+            "mime-type": "image/png",
+            "filesize": 1118342,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/08/DREAMER-HAMILTON1920-x-930-MAW-1536x741.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-01-15 20:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "15",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-01-15 22:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "15",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-16 01:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "16",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-16 03:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "16",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CAD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": true,
+      "featured": true,
+      "categories": [
+        {
+          "name": "Concerts",
+          "slug": "concerts",
+          "term_group": 0,
+          "term_taxonomy_id": 12,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 23,
+          "filter": "raw",
+          "id": 12,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/12",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        }
+      ],
+      "tags": [],
+      "venue": {
+        "id": 979,
+        "author": "5",
+        "status": "publish",
+        "date": "2023-06-05 18:59:08",
+        "date_utc": "2023-06-05 18:59:08",
+        "modified": "2023-08-10 20:10:11",
+        "modified_utc": "2023-08-10 20:10:11",
+        "url": "https://mcintyrepac.ca/venue/mcintyre-performing-arts-centre/",
+        "venue": "McIntyre Performing Arts Centre",
+        "slug": "mcintyre-performing-arts-centre",
+        "address": "135 Fennell Ave W",
+        "city": "Hamilton",
+        "country": "Canada",
+        "province": "ON",
+        "zip": "L9C 0E5",
+        "phone": "(905) 575-2231",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "mcintyrepac.ca?id=979",
+        "global_id_lineage": [
+          "mcintyrepac.ca?id=979"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": {
+        "_ecp_custom_2": {
+          "label": "Feature Options",
+          "value": "Homepage Slider Feature|Homepage Featured Events|Homepage Upcoming Events"
+        },
+        "_ecp_custom_5": {
+          "label": "Buy Tickets External URL",
+          "value": "https://ci.ovationtix.com/36734/production/1290244?promo=HOLIDAY"
+        },
+        "_ecp_custom_10": {
+          "label": "Slideshow Title",
+          "value": "DREAMER – The Authentic Supertramp Experience"
+        },
+        "_ecp_custom_12": {
+          "label": "Price Tier 1 Label",
+          "value": "Premium"
+        },
+        "_ecp_custom_13": {
+          "label": "Price Tier 1 Amount",
+          "value": "62.00"
+        },
+        "_ecp_custom_14": {
+          "label": "Price Tier 2 Label",
+          "value": "Regular"
+        },
+        "_ecp_custom_15": {
+          "label": "Price Tier 2 Amount",
+          "value": "56.00"
+        },
+        "_ecp_custom_17": {
+          "label": "Price Tier 3 Label",
+          "value": "Balcony Rear"
+        },
+        "_ecp_custom_21": {
+          "label": "Price Tier 3 Amount",
+          "value": "49.00"
+        }
+      },
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 4676,
+      "global_id": "mcintyrepac.ca?id=4676",
+      "global_id_lineage": [
+        "mcintyrepac.ca?id=4676"
+      ],
+      "author": "15",
+      "status": "publish",
+      "date": "2026-10-21 11:14:18",
+      "date_utc": "2026-10-21 15:14:18",
+      "modified": "2026-10-22 09:28:14",
+      "modified_utc": "2026-10-22 13:28:14",
+      "url": "https://mcintyrepac.ca/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-2/",
+      "rest_url": "https://mcintyrepac.ca/wp-json/tribe/events/v1/events/4676",
+      "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
+      "description": "<p>⭐<em><strong> Ballet of Lights: Sleeping Beauty</strong> Sleeping Beauty’s had a glow-up! Watch as dancers in illuminated costumes bring the princess’ story to life, from her enchanted sleep to her true love’s kiss. This is Sleeping Beauty&#8217;s tale, reimagined!</em></p>\n<p><strong>Highlights</strong><br />\n🩰 Follow the gentle princess on her journey from an enchanted sleep to a magical awakening in this spectacular ballet.<br />\n🎵 Our most talented dancers bring the story to life, accompanied by a stunning soundtrack featuring works by the greatest classical composers.<br />\n📖 <em>Sleeping Beauty</em> is reimagined through ballet<br />\n🤩 Illuminated costumes respond to every movement, turning the stage into a living, breathing canvas of light.<br />\n✨ An intimate venue, soft glow, and a stage that feels beautifully close.</p>\n<p><strong>General Info</strong><br />\n📅 Dates and times: select your date &amp; time directly in the ticket selector<br />\n📍 Location: McIntyre Performing Arts Centre 135 Fennell Ave W, Hamilton, ON L9C 0E5, Canada<br />\n⏳ Duration: 60 minutes (doors open 30 mins prior to the start time, late entry is not permitted and there is no intermission)<br />\n👤 Age requirement: 5+. Children under 16 must be accompanied by an adult<br />\n♿ Accessibility: venue is ADA compliant<br />\n❓ For more information, please consult the FAQs of this experience <a href=\"https://docs.google.com/document/d/e/2PACX-1vRFmwXkUXlt5Dm0EBi7KlQl9aV6Lr0MUCiS7TINH0yrsFsgrSLSmudOPZ6UvQsZto2Yr_5fxLpigi9P/pub\" target=\"_blank\" rel=\"noopener\">here</a><br />\n🪑 Seats are allocated on a first-come, first-served basis within each zone. We recommend you arrive early<br />\n✨ If you would like to book a private show or buy tickets for a large group (30+ people), click <a href=\"https://balletoflights.com/groups/#private-events\" target=\"_blank\" rel=\"noopener\">here</a></p>\n<p><strong>Description</strong><br />\nBallet of Lights is a magical experience where ballet and modern technology unite to create an unparalleled artistic masterpiece, where talented dancers literally light up the stage with brilliant sequences and phosphorescent costumes. It&#8217;s a breathtakingly beautiful production that transcends tradition and takes you on a journey beyond imagination. Get your tickets now for <em>Ballet of Lights: Sleeping Beauty in a Sparkling Show</em> in Hamilton!</p>\n<p><strong>Need Help?</strong><a href=\"https://support.feverup.com/hc/en-us/requests/new?city=YHM&amp;country=CA&amp;plan_id=355325&amp;plan_name=We+call+it+Ballet%3A+Sleeping+Beauty+Dance+%26+Light+Show&amp;showContactLink=true&amp;ticket_form_id=360001032452\"> Contact Support Here</a></p>\n<p><b>***Note the balcony is only accessible via stairs***</b></p>",
+      "excerpt": "<p>Watch as dancers in illuminated costumes bring the princess’ story to life, from her enchanted sleep to her true love’s kiss. This is Sleeping Beauty&#8217;s tale, reimagined!</p>",
+      "slug": "ballet-of-lights-sleeping-beauty-in-a-sparkling-show-2",
+      "image": {
+        "url": "https://mcintyrepac.ca/wp-content/uploads/2026/04/1.png",
+        "id": 4675,
+        "extension": "png",
+        "width": 1920,
+        "height": 1080,
+        "filesize": 1540535,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 169,
+            "mime-type": "image/png",
+            "filesize": 45914,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/04/1-300x169.png"
+          },
+          "large": {
+            "width": 1024,
+            "height": 576,
+            "mime-type": "image/png",
+            "filesize": 445067,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/04/1-1024x576.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 26351,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/04/1-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 432,
+            "mime-type": "image/png",
+            "filesize": 261132,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/04/1-768x432.png"
+          },
+          "1536x1536": {
+            "width": 1536,
+            "height": 864,
+            "mime-type": "image/png",
+            "filesize": 918901,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/04/1-1536x864.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-01-23 18:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "23",
+        "hour": "18",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-01-23 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "23",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-23 23:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "23",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-24 00:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "24",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CAD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [
+        {
+          "name": "Dance",
+          "slug": "dance",
+          "term_group": 0,
+          "term_taxonomy_id": 20,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 18,
+          "filter": "raw",
+          "id": 20,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/20",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        },
+        {
+          "name": "Performance",
+          "slug": "performance",
+          "term_group": 0,
+          "term_taxonomy_id": 14,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 12,
+          "filter": "raw",
+          "id": 14,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/14",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        }
+      ],
+      "tags": [],
+      "venue": {
+        "id": 979,
+        "author": "5",
+        "status": "publish",
+        "date": "2023-06-05 18:59:08",
+        "date_utc": "2023-06-05 18:59:08",
+        "modified": "2023-08-10 20:10:11",
+        "modified_utc": "2023-08-10 20:10:11",
+        "url": "https://mcintyrepac.ca/venue/mcintyre-performing-arts-centre/",
+        "venue": "McIntyre Performing Arts Centre",
+        "slug": "mcintyre-performing-arts-centre",
+        "address": "135 Fennell Ave W",
+        "city": "Hamilton",
+        "country": "Canada",
+        "province": "ON",
+        "zip": "L9C 0E5",
+        "phone": "(905) 575-2231",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "mcintyrepac.ca?id=979",
+        "global_id_lineage": [
+          "mcintyrepac.ca?id=979"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": {
+        "_ecp_custom_2": {
+          "label": "Feature Options",
+          "value": "Homepage Upcoming Events"
+        },
+        "_ecp_custom_5": {
+          "label": "Buy Tickets External URL",
+          "value": "https://feverup.com/m/355325"
+        },
+        "_ecp_custom_10": {
+          "label": "Slideshow Title",
+          "value": "Ballet of Lights: Sleeping Beauty in a Sparkling Show"
+        },
+        "_ecp_custom_12": {
+          "label": "Price Tier 1 Label",
+          "value": "Zone A"
+        },
+        "_ecp_custom_13": {
+          "label": "Price Tier 1 Amount",
+          "value": "70"
+        },
+        "_ecp_custom_14": {
+          "label": "Price Tier 2 Label",
+          "value": "Zone B"
+        },
+        "_ecp_custom_15": {
+          "label": "Price Tier 2 Amount",
+          "value": "62"
+        },
+        "_ecp_custom_17": {
+          "label": "Price Tier 3 Label",
+          "value": "Zone C"
+        },
+        "_ecp_custom_21": {
+          "label": "Price Tier 3 Amount",
+          "value": "52"
+        }
+      },
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 4381,
+      "global_id": "mcintyrepac.ca?id=4381",
+      "global_id_lineage": [
+        "mcintyrepac.ca?id=4381"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-04-23 11:54:39",
+      "date_utc": "2026-04-23 15:54:39",
+      "modified": "2026-05-11 12:33:16",
+      "modified_utc": "2026-05-11 16:33:16",
+      "url": "https://mcintyrepac.ca/event/swan-lake-2/",
+      "rest_url": "https://mcintyrepac.ca/wp-json/tribe/events/v1/events/4381",
+      "title": "Swan Lake &#8211; International Ballet Stars",
+      "description": "<h2 style=\"text-align: center;\">ONE NIGHT ONLY — A must-see theatrical event.</h2>\n<h2 style=\"text-align: center;\">Presented by International Ballet Stars.</h2>\n<p><iframe title=\"Swan Lake in Hamilton, ON I McIntyre Performing Arts Centre I International Ballet Stars\" width=\"800\" height=\"450\" src=\"https://www.youtube.com/embed/-KeM4xXj9GY?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></p>\n<p style=\"text-align: center;\">Experience the world&#8217;s most beloved ballet like never before. International Ballet Stars returns with a breathtaking production set to Tchaikovsky&#8217;s iconic score, performed by a world-class international cast representing four continents.</p>\n<p style=\"text-align: center;\">From the moonlit lakeside where Princess Odette is held under a powerful spell, to the dazzling royal ballroom where the seductive Odile delivers the legendary 32 fouettés — every scene is filled with drama, precision, and unforgettable beauty.</p>\n<p style=\"text-align: center;\">This large-scale, Broadway-caliber production brings together over 150 handcrafted costumes, richly detailed sets, and an exceptional company of dancers to create a spectacular live experience. Elegant, emotional, and visually stunning — Swan Lake is more than a ballet. It is a night at the theater you will remember long after the final curtain.</p>\n<p style=\"text-align: center;\">A timeless story of love, betrayal, and redemption, captivating audiences of all generations.</p>\n<p style=\"text-align: center;\">The performance is presented in two acts and runs 2 hours and 15 minutes, including one 20-minute intermission.</p>\n<p style=\"text-align: center;\">Artistic Direction: Artem Yachmennikov — Former Principal Dancer, San Francisco Ballet &amp; Dutch National Ballet.</p>\n<p style=\"text-align: center;\">One night only — secure your seats now!</p>\n<p style=\"text-align: center;\">For cast, synopsis, and FAQ, visit: <a href=\"http://www.InternationalBalletStars.com\">www.InternationalBalletStars.com</a></p>\n<hr />\n<h1 style=\"text-align: center;\">VIP Experience</h1>\n<p style=\"text-align: center;\">Swan Lake Backstage Experience &#8211; Limited Number of Guests</p>\n<h2 style=\"text-align: center;\">The VIPs include:</h2>\n<p style=\"text-align: center;\">&#8211; Premium seating</p>\n<p style=\"text-align: center;\">&#8211; Complimentary photo opportunity with a ballerina &amp; a scenery backdrop before the show and during intermission.</p>\n<p style=\"text-align: center;\">&#8211; Backstage tour &#8211; a unique experience to look closer IBS world of art* &#8211; gathering 45 mins prior to the event next to the merchandise table at the lobby.</p>\n<p style=\"text-align: center;\">An exclusive invitation to step behind the curtain and experience Swan Lake from the inside. Enjoy a private guided backstage tour where you will explore the costumes and scenic elements up close, while hearing the story behind the ballet and learning more about the company and its artists. The production features over 150 handcrafted costumes, carefully created and hand-painted by skilled artisans and designers from Ukraine — offering a rare opportunity to see this level of craftsmanship up close. The IBS ballet artist in costume will be present, offering a unique opportunity to capture a beautiful on-stage photo set against the performance scenery. Designed for a very limited number of guests, this experience offers a rare glimpse into the world behind the performance.</p>\n<hr />\n<p style=\"text-align: center;\"><strong><b>**Note the balcony is only accessible via stairs**</b></strong></p>\n<p style=\"text-align: center;\"><strong><b>**ALL TICKETS ARE FINAL SALE AND NON-REFUNDABLE</b><b>**</b></strong></p>",
+      "excerpt": "<p>A Broadway-caliber Swan Lake: 150 handcrafted costumes, a world-class cast from four continents, and one night to remember.</p>",
+      "slug": "swan-lake-2",
+      "image": {
+        "url": "https://mcintyrepac.ca/wp-content/uploads/2027/10/March-17_Swan-Lake_1920x930-website.png",
+        "id": 4402,
+        "extension": "png",
+        "width": 1920,
+        "height": 930,
+        "filesize": 2126202,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 145,
+            "mime-type": "image/png",
+            "filesize": 69332,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2027/10/March-17_Swan-Lake_1920x930-website-300x145.png"
+          },
+          "large": {
+            "width": 1024,
+            "height": 496,
+            "mime-type": "image/png",
+            "filesize": 641177,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2027/10/March-17_Swan-Lake_1920x930-website-1024x496.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 44978,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2027/10/March-17_Swan-Lake_1920x930-website-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 372,
+            "mime-type": "image/png",
+            "filesize": 383194,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2027/10/March-17_Swan-Lake_1920x930-website-768x372.png"
+          },
+          "1536x1536": {
+            "width": 1536,
+            "height": 744,
+            "mime-type": "image/png",
+            "filesize": 1311103,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2027/10/March-17_Swan-Lake_1920x930-website-1536x744.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-03-17 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "17",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-03-17 21:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "17",
+        "hour": "21",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-03-17 23:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "17",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-03-18 01:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "18",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CAD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "www.InternationalBalletStars.com",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": true,
+      "featured": true,
+      "categories": [
+        {
+          "name": "Dance",
+          "slug": "dance",
+          "term_group": 0,
+          "term_taxonomy_id": 20,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 18,
+          "filter": "raw",
+          "id": 20,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/20",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        }
+      ],
+      "tags": [],
+      "venue": {
+        "id": 979,
+        "author": "5",
+        "status": "publish",
+        "date": "2023-06-05 18:59:08",
+        "date_utc": "2023-06-05 18:59:08",
+        "modified": "2023-08-10 20:10:11",
+        "modified_utc": "2023-08-10 20:10:11",
+        "url": "https://mcintyrepac.ca/venue/mcintyre-performing-arts-centre/",
+        "venue": "McIntyre Performing Arts Centre",
+        "slug": "mcintyre-performing-arts-centre",
+        "address": "135 Fennell Ave W",
+        "city": "Hamilton",
+        "country": "Canada",
+        "province": "ON",
+        "zip": "L9C 0E5",
+        "phone": "(905) 575-2231",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "mcintyrepac.ca?id=979",
+        "global_id_lineage": [
+          "mcintyrepac.ca?id=979"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": {
+        "_ecp_custom_5": {
+          "label": "Buy Tickets External URL",
+          "value": "https://ci.ovationtix.com/36734/production/1274727"
+        },
+        "_ecp_custom_8": {
+          "label": "Homepage Slideshow Subheading",
+          "value": "By International Ballet Stars"
+        },
+        "_ecp_custom_10": {
+          "label": "Slideshow Title",
+          "value": "Swan Lake"
+        },
+        "_ecp_custom_12": {
+          "label": "Price Tier 1 Label",
+          "value": "VIP"
+        },
+        "_ecp_custom_13": {
+          "label": "Price Tier 1 Amount",
+          "value": "125"
+        },
+        "_ecp_custom_14": {
+          "label": "Price Tier 2 Label",
+          "value": "Gold"
+        },
+        "_ecp_custom_15": {
+          "label": "Price Tier 2 Amount",
+          "value": "85"
+        },
+        "_ecp_custom_17": {
+          "label": "Price Tier 3 Label",
+          "value": "Silver"
+        },
+        "_ecp_custom_21": {
+          "label": "Price Tier 3 Amount",
+          "value": "65"
+        }
+      },
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 4792,
+      "global_id": "mcintyrepac.ca?id=4792",
+      "global_id_lineage": [
+        "mcintyrepac.ca?id=4792"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-12-21 12:17:46",
+      "date_utc": "2026-12-21 17:17:46",
+      "modified": "2026-12-21 15:41:27",
+      "modified_utc": "2026-12-21 20:41:27",
+      "url": "https://mcintyrepac.ca/event/the-shoop-shoop-show-the-cher-collection/",
+      "rest_url": "https://mcintyrepac.ca/wp-json/tribe/events/v1/events/4792",
+      "title": "The Shoop Shoop Show &#8211; The Cher Collection",
+      "description": "<h1 style=\"text-align: left;\"><strong>The Shoop Shoop Show &#8211; The Cher Collection</strong></h1>\n<p><iframe title=\"The Shoop Shoop Show - The Cher Collection (Extended Trailer)\" width=\"800\" height=\"450\" src=\"https://www.youtube.com/embed/0KTU36SrKF0?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></p>\n<p style=\"text-align: left;\">Following its acclaimed international debut tour and London West End success in<br />\n2026, <strong>The Shoop Shoop Show – The Cher Collection</strong> returns to theatres in 2027!</p>\n<p style=\"text-align: left;\">Get ready to Turn Back Time and experience the magic of Cher like never before in<br />\nthis exhilarating theatrical concert spectacular, bursting with glamour, incredible live<br />\nmusic and an electrifying party atmosphere.</p>\n<p style=\"text-align: left;\">Starring internationally acclaimed entertainer and <strong>ITV’s Starstruck winner Rachael</strong><br />\n<strong>Hawnt</strong>, whose incredible vocals have been praised as <strong>“world class” by Simon</strong><br />\n<strong>Cowell,</strong> the production has enjoyed a hugely successful debut tour, including sold-out<br />\nCanadian performances and a celebrated London West End appearance.</p>\n<p style=\"text-align: left;\">This dazzling production celebrates every decade of Cher’s extraordinary career. From<br />\ndisco anthems and pop-rock chart-toppers to the timeless hits that have made her a<br />\nglobal icon, prepare to sing, dance and believe as Rachael delivers a breathtakingly<br />\nauthentic performance.</p>\n<p style=\"text-align: left;\">And there&#8217;s even more to celebrate as Rachael brings Cher&#8217;s iconic Dancing Queen<br />\nalbum to life, featuring unforgettable sing-along renditions of some of ABBA&#8217;s greatest<br />\nhits.</p>\n<p style=\"text-align: left;\">Dressed to kill with breathtaking custom-made costumes, fabulous choreography,<br />\nspectacular production and a world-class live band, <strong>The Shoop Shoop Show – The</strong><br />\n<strong>Cher Collection</strong> promises an unforgettable night of music, nostalgia, humour and<br />\npure entertainment.</p>\n<p style=\"text-align: left;\">Grab your tickets, glam up, unleash your inner diva and join us for a spectacular<br />\ncelebration of the one and only Goddess of Pop!</p>\n<p style=\"text-align: left;\">Get ready to Believe!</p>\n<hr />\n<p style=\"text-align: center;\"><strong>NOTE: The balcony is only accessible via stairs</strong></p>\n<p style=\"text-align: center;\"><strong>*ALL TICKETS ARE FINAL SALE AND NON-REFUNDABLE*</strong></p>",
+      "excerpt": "<p>Get ready to Turn Back Time and experience Cher like never before starring Rachael Hawnt, whose incredible vocals have been praised as “World class” by Simon Cowell. </p>",
+      "slug": "the-shoop-shoop-show-the-cher-collection",
+      "image": {
+        "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Cher-1920-x-930-pixels-mid-right-focus.jpg",
+        "id": 4793,
+        "extension": "jpg",
+        "width": 1920,
+        "height": 930,
+        "filesize": 1106609,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 145,
+            "mime-type": "image/jpeg",
+            "filesize": 12831,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Cher-1920-x-930-pixels-mid-right-focus-300x145.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 496,
+            "mime-type": "image/jpeg",
+            "filesize": 86522,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Cher-1920-x-930-pixels-mid-right-focus-1024x496.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 6899,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Cher-1920-x-930-pixels-mid-right-focus-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 372,
+            "mime-type": "image/jpeg",
+            "filesize": 55573,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Cher-1920-x-930-pixels-mid-right-focus-768x372.jpg"
+          },
+          "1536x1536": {
+            "width": 1536,
+            "height": 744,
+            "mime-type": "image/jpeg",
+            "filesize": 164829,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Cher-1920-x-930-pixels-mid-right-focus-1536x744.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-04-13 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "13",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-04-13 21:20:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "13",
+        "hour": "21",
+        "minutes": "20",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-04-13 23:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "13",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-04-14 01:20:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "14",
+        "hour": "01",
+        "minutes": "20",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CAD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": true,
+      "featured": true,
+      "categories": [
+        {
+          "name": "Concerts",
+          "slug": "concerts",
+          "term_group": 0,
+          "term_taxonomy_id": 12,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 23,
+          "filter": "raw",
+          "id": 12,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/12",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        },
+        {
+          "name": "Tribute",
+          "slug": "tribute",
+          "term_group": 0,
+          "term_taxonomy_id": 35,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 5,
+          "filter": "raw",
+          "id": 35,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/35",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        }
+      ],
+      "tags": [],
+      "venue": {
+        "id": 979,
+        "author": "5",
+        "status": "publish",
+        "date": "2023-06-05 18:59:08",
+        "date_utc": "2023-06-05 18:59:08",
+        "modified": "2023-08-10 20:10:11",
+        "modified_utc": "2023-08-10 20:10:11",
+        "url": "https://mcintyrepac.ca/venue/mcintyre-performing-arts-centre/",
+        "venue": "McIntyre Performing Arts Centre",
+        "slug": "mcintyre-performing-arts-centre",
+        "address": "135 Fennell Ave W",
+        "city": "Hamilton",
+        "country": "Canada",
+        "province": "ON",
+        "zip": "L9C 0E5",
+        "phone": "(905) 575-2231",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "mcintyrepac.ca?id=979",
+        "global_id_lineage": [
+          "mcintyrepac.ca?id=979"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": {
+        "_ecp_custom_2": {
+          "label": "Feature Options",
+          "value": "Homepage Slider Feature|Homepage Featured Events|Homepage Upcoming Events"
+        },
+        "_ecp_custom_5": {
+          "label": "Buy Tickets External URL",
+          "value": "https://ci.ovationtix.com/36734/production/1299728"
+        },
+        "_ecp_custom_10": {
+          "label": "Slideshow Title",
+          "value": "The Shoop Shoop Show - The Cher Collection"
+        },
+        "_ecp_custom_12": {
+          "label": "Price Tier 1 Label",
+          "value": "Premium"
+        },
+        "_ecp_custom_13": {
+          "label": "Price Tier 1 Amount",
+          "value": "69.00"
+        },
+        "_ecp_custom_14": {
+          "label": "Price Tier 2 Label",
+          "value": "Regular"
+        },
+        "_ecp_custom_15": {
+          "label": "Price Tier 2 Amount",
+          "value": "65.00"
+        }
+      },
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 4309,
+      "global_id": "mcintyrepac.ca?id=4309",
+      "global_id_lineage": [
+        "mcintyrepac.ca?id=4309"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-09-17 09:00:40",
+      "date_utc": "2026-09-17 13:00:40",
+      "modified": "2026-09-18 11:46:59",
+      "modified_utc": "2026-09-18 15:46:59",
+      "url": "https://mcintyrepac.ca/event/hotel-california-2/",
+      "rest_url": "https://mcintyrepac.ca/wp-json/tribe/events/v1/events/4309",
+      "title": "Hotel California",
+      "description": "<p style=\"text-align: center;\">Canada’s own <b>HOTEL CALIFORNIA</b>, the original <b>Eagles </b>tribute returns to Hamilton’s <i>McIntyre Performing Arts Centre</i> on <b><u>Saturday April 17th</u></b>.  This is the full <b>6-piece</b> production and is without question the <b>best live Eagles production</b> you will experience this side of the <u>Las Vegas Sphere.</u></p>\n<p style=\"text-align: center;\">For almost <u>four decades</u>, <b>HOTEL CALIFORNIA</b> has been re-creating the <b>legendary</b> sound of <b>THE EAGLES,</b> and thrilling audiences all over the world. The band set the bar in 1986 and they&#8217;ve remained the industry leading substitute for The Eagles ever since, playing to huge outdoor and arena audiences, sharing bills with some of rock&#8217;s legends, and <u>going places no tribute band has gone before.</u></p>\n<p style=\"text-align: center;\">You can count on <b>incredible</b> <b>lead vocal similarity</b>, <b>intensely accurate instrumental work</b>, <b>soaring harmonies</b>, and a t<b>op flight live performance</b>.</p>\n<p style=\"text-align: center;\"><b>HOTEL CALIFORNIA</b>&#8216;s show has evolved into a <b>masterful celebration of The Eagles&#8217; music</b>, as one of the most game-changing song catalogs in the history of rock n&#8217; roll is performed to perfection.</p>\n<p style=\"text-align: center;\"><i>If you love The Eagles &#8211; you&#8217;ve just found the next-best thing.</i></p>\n<p style=\"text-align: center;\">Parking is included with your ticket for this event.</p>\n<p style=\"text-align: center;\"><strong><b>**Note the balcony is only accessible via stairs**</b></strong></p>\n<p style=\"text-align: center;\"><strong><b>**ALL TICKETS ARE FINAL SALE AND NON-REFUNDABLE</b><b>**</b></strong></p>\n<p><iframe title=\"Hotel California\" src=\"https://player.vimeo.com/video/1173373355?dnt=1&amp;app_id=122963\" width=\"800\" height=\"450\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe></p>",
+      "excerpt": "<p>If you love The Eagles &#8211; you&#8217;ve just found the next-best thing.</p>",
+      "slug": "hotel-california-2",
+      "image": {
+        "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Web-1920-x-930-A.jpg",
+        "id": 4615,
+        "extension": "jpg",
+        "width": 1920,
+        "height": 930,
+        "filesize": 1540708,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 145,
+            "mime-type": "image/jpeg",
+            "filesize": 14005,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Web-1920-x-930-A-300x145.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 496,
+            "mime-type": "image/jpeg",
+            "filesize": 108659,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Web-1920-x-930-A-1024x496.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 7368,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Web-1920-x-930-A-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 372,
+            "mime-type": "image/jpeg",
+            "filesize": 68042,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Web-1920-x-930-A-768x372.jpg"
+          },
+          "1536x1536": {
+            "width": 1536,
+            "height": 744,
+            "mime-type": "image/jpeg",
+            "filesize": 217442,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/Web-1920-x-930-A-1536x744.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-04-17 19:30:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "17",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2027-04-17 22:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "17",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-04-17 23:30:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "17",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-04-18 02:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "18",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CAD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": true,
+      "featured": true,
+      "categories": [
+        {
+          "name": "Concerts",
+          "slug": "concerts",
+          "term_group": 0,
+          "term_taxonomy_id": 12,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 23,
+          "filter": "raw",
+          "id": 12,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/12",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        },
+        {
+          "name": "Live Music",
+          "slug": "live-music",
+          "term_group": 0,
+          "term_taxonomy_id": 15,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 12,
+          "filter": "raw",
+          "id": 15,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/15",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        }
+      ],
+      "tags": [],
+      "venue": {
+        "id": 979,
+        "author": "5",
+        "status": "publish",
+        "date": "2023-06-05 18:59:08",
+        "date_utc": "2023-06-05 18:59:08",
+        "modified": "2023-08-10 20:10:11",
+        "modified_utc": "2023-08-10 20:10:11",
+        "url": "https://mcintyrepac.ca/venue/mcintyre-performing-arts-centre/",
+        "venue": "McIntyre Performing Arts Centre",
+        "slug": "mcintyre-performing-arts-centre",
+        "address": "135 Fennell Ave W",
+        "city": "Hamilton",
+        "country": "Canada",
+        "province": "ON",
+        "zip": "L9C 0E5",
+        "phone": "(905) 575-2231",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "mcintyrepac.ca?id=979",
+        "global_id_lineage": [
+          "mcintyrepac.ca?id=979"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": {
+        "_ecp_custom_2": {
+          "label": "Feature Options",
+          "value": "Homepage Slider Feature|Homepage Featured Events|Homepage Upcoming Events"
+        },
+        "_ecp_custom_5": {
+          "label": "Buy Tickets External URL",
+          "value": "https://ci.ovationtix.com/36734/production/1270763"
+        },
+        "_ecp_custom_10": {
+          "label": "Slideshow Title",
+          "value": "Hotel California"
+        },
+        "_ecp_custom_12": {
+          "label": "Price Tier 1 Label",
+          "value": "Premium"
+        },
+        "_ecp_custom_13": {
+          "label": "Price Tier 1 Amount",
+          "value": "61.85"
+        },
+        "_ecp_custom_14": {
+          "label": "Price Tier 2 Label",
+          "value": "Regular"
+        },
+        "_ecp_custom_15": {
+          "label": "Price Tier 2 Amount",
+          "value": "56.02"
+        },
+        "_ecp_custom_17": {
+          "label": "Price Tier 3 Label",
+          "value": "Accessible"
+        },
+        "_ecp_custom_21": {
+          "label": "Price Tier 3 Amount",
+          "value": "56.02"
+        }
+      },
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 4699,
+      "global_id": "mcintyrepac.ca?id=4699",
+      "global_id_lineage": [
+        "mcintyrepac.ca?id=4699"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-12-01 10:16:59",
+      "date_utc": "2026-12-01 15:16:59",
+      "modified": "2026-12-18 10:58:05",
+      "modified_utc": "2026-12-18 15:58:05",
+      "url": "https://mcintyrepac.ca/event/niagara-pink-floyd/",
+      "rest_url": "https://mcintyrepac.ca/wp-json/tribe/events/v1/events/4699",
+      "title": "Niagara Pink Floyd",
+      "description": "<p style=\"text-align: center;\"><b>EXPERIENCE PINK FLOYD NIAGARA &#8211; The best of Floyd LIVE | Supporting Diabetes Canada</b></p>\n<p style=\"text-align: center;\">Since 2007, <strong>Pink Floyd Niagara</strong> has performed the music of Pink Floyd to thousands of dedicated fans.  More than just &#8220;notes and cuts&#8221;, this is a multimedia presentation that takes the audience on a journey through time and space.</p>\n<p style=\"text-align: center;\">This award-winning 10-piece ensemble recreates, with astounding accuracy, material from Pink Floyd&#8217;s 60 years of musical history with an audio/visual sensory presentation that will leave you spellbound.</p>\n<p style=\"text-align: center;\">This event is proudly in support of <strong>Diabetes Canada</strong>! Proceeds from this event will go to support Diabetes Canada&#8217;s mission to help lead the fight against diabetes by helping people with diabetes live healthy lives while they work to find a cure.</p>\n<p style=\"text-align: center;\">Join us for a fantastic night of live music and a great cause!</p>\n<p><iframe title=\"Pink Floyd Niagara Promo\" width=\"800\" height=\"450\" src=\"https://www.youtube.com/embed/PFobzQ1q7mw?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></p>\n<hr />\n<p style=\"text-align: center;\"><strong>NOTE: The balcony is only accessible via stairs</strong></p>\n<p style=\"text-align: center;\"><strong>*ALL TICKETS ARE FINAL SALE AND NON-REFUNDABLE*</strong></p>",
+      "excerpt": "<p>Canada&#8217;s PREMIER Floyd Experience</p>",
+      "slug": "niagara-pink-floyd",
+      "image": {
+        "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/PINK-FLOYD-NIAGARA-HAMILTON-DC-Lobby-TVo1920-x-1080-1.png",
+        "id": 4729,
+        "extension": "png",
+        "width": 1920,
+        "height": 1080,
+        "filesize": 1555376,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 169,
+            "mime-type": "image/png",
+            "filesize": 68685,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/PINK-FLOYD-NIAGARA-HAMILTON-DC-Lobby-TVo1920-x-1080-1-300x169.png"
+          },
+          "large": {
+            "width": 1024,
+            "height": 576,
+            "mime-type": "image/png",
+            "filesize": 522529,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/PINK-FLOYD-NIAGARA-HAMILTON-DC-Lobby-TVo1920-x-1080-1-1024x576.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 34917,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/PINK-FLOYD-NIAGARA-HAMILTON-DC-Lobby-TVo1920-x-1080-1-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 432,
+            "mime-type": "image/png",
+            "filesize": 328191,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/PINK-FLOYD-NIAGARA-HAMILTON-DC-Lobby-TVo1920-x-1080-1-768x432.png"
+          },
+          "1536x1536": {
+            "width": 1536,
+            "height": 864,
+            "mime-type": "image/png",
+            "filesize": 990932,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/12/PINK-FLOYD-NIAGARA-HAMILTON-DC-Lobby-TVo1920-x-1080-1-1536x864.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-07-09 20:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "07",
+        "day": "09",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-07-09 22:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "07",
+        "day": "09",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-07-10 00:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "07",
+        "day": "10",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-07-10 02:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "07",
+        "day": "10",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CAD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": true,
+      "featured": true,
+      "categories": [
+        {
+          "name": "Benefit",
+          "slug": "benefit",
+          "term_group": 0,
+          "term_taxonomy_id": 21,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 3,
+          "filter": "raw",
+          "id": 21,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/21",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        },
+        {
+          "name": "Concerts",
+          "slug": "concerts",
+          "term_group": 0,
+          "term_taxonomy_id": 12,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 23,
+          "filter": "raw",
+          "id": 12,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/12",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        }
+      ],
+      "tags": [],
+      "venue": {
+        "id": 979,
+        "author": "5",
+        "status": "publish",
+        "date": "2023-06-05 18:59:08",
+        "date_utc": "2023-06-05 18:59:08",
+        "modified": "2023-08-10 20:10:11",
+        "modified_utc": "2023-08-10 20:10:11",
+        "url": "https://mcintyrepac.ca/venue/mcintyre-performing-arts-centre/",
+        "venue": "McIntyre Performing Arts Centre",
+        "slug": "mcintyre-performing-arts-centre",
+        "address": "135 Fennell Ave W",
+        "city": "Hamilton",
+        "country": "Canada",
+        "province": "ON",
+        "zip": "L9C 0E5",
+        "phone": "(905) 575-2231",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "mcintyrepac.ca?id=979",
+        "global_id_lineage": [
+          "mcintyrepac.ca?id=979"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": {
+        "_ecp_custom_2": {
+          "label": "Feature Options",
+          "value": "Homepage Slider Feature|Homepage Featured Events|Homepage Upcoming Events"
+        },
+        "_ecp_custom_5": {
+          "label": "Buy Tickets External URL",
+          "value": "https://ci.ovationtix.com/36734/production/1298355?performanceId=11896629"
+        },
+        "_ecp_custom_8": {
+          "label": "Homepage Slideshow Subheading",
+          "value": "In Support of Diabetes Canada"
+        },
+        "_ecp_custom_10": {
+          "label": "Slideshow Title",
+          "value": "Niagara Pink Floyd"
+        },
+        "_ecp_custom_12": {
+          "label": "Price Tier 1 Label",
+          "value": "Premium"
+        },
+        "_ecp_custom_13": {
+          "label": "Price Tier 1 Amount",
+          "value": "63.16"
+        },
+        "_ecp_custom_14": {
+          "label": "Price Tier 2 Label",
+          "value": "Regular"
+        },
+        "_ecp_custom_15": {
+          "label": "Price Tier 2 Amount",
+          "value": "54.16"
+        },
+        "_ecp_custom_17": {
+          "label": "Price Tier 3 Label",
+          "value": "Balcony"
+        },
+        "_ecp_custom_21": {
+          "label": "Price Tier 3 Amount",
+          "value": "54.16"
+        }
+      },
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 4681,
+      "global_id": "mcintyrepac.ca?id=4681",
+      "global_id_lineage": [
+        "mcintyrepac.ca?id=4681"
+      ],
+      "author": "15",
+      "status": "publish",
+      "date": "2026-11-05 12:00:52",
+      "date_utc": "2026-11-05 17:00:52",
+      "modified": "2026-11-03 10:36:30",
+      "modified_utc": "2026-11-03 15:36:30",
+      "url": "https://mcintyrepac.ca/event/joe-avati/",
+      "rest_url": "https://mcintyrepac.ca/wp-json/tribe/events/v1/events/4681",
+      "title": "Joe Avati &#8211; Good Old Days",
+      "description": "<p style=\"text-align: center;\">The Good Old Days &#8230;.. or were they ?</p>\n<p style=\"text-align: center;\">Over the last 30 years <strong>Joe Avati</strong> has established himself as one of the <em>biggest</em> comedy exports Australia has produced with his shows about growing up Italian in Australia. Recently he has expanded his audiences with the introduction of material which has transcended his multicultural following with his deadly accurate and extremely relatable routines about the differences in cultures and characteristics of varying generations. The fact that his show is <em>clean</em> and <em>family friendly</em> has also widened his audience such that three generations of the one family can attend and enjoy his show which is a truly unique experience in this era of entertainment.</p>\n<p style=\"text-align: center;\">Let him take you on a trip down memory lane and reminisce about the <em>&#8216;Good Old Days&#8217;</em> like only <strong>Joe Avati</strong> can proving why he is one of the <em>most successful and well loved comedians</em> in the world.</p>\n<p><iframe title=\"Italian Mums - Joe Avati\" width=\"800\" height=\"450\" src=\"https://www.youtube.com/embed/8Tl1OtSWifQ?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></p>\n<hr />\n<p style=\"text-align: center;\"><strong><b>**Note the balcony is only accessible via stairs**</b></strong></p>\n<p style=\"text-align: center;\"><strong><b>**ALL TICKETS ARE FINAL SALE AND NON-REFUNDABLE</b><b>**</b></strong></p>",
+      "excerpt": "<p>Joe Avati will make laugh hysterically as he makes you relive the Good old days.</p>",
+      "slug": "joe-avati",
+      "image": {
+        "url": "https://mcintyrepac.ca/wp-content/uploads/2026/10/Joe-Avati-Hamilton-1920-x-930-px.png",
+        "id": 4683,
+        "extension": "png",
+        "width": 1920,
+        "height": 930,
+        "filesize": 2296975,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 145,
+            "mime-type": "image/png",
+            "filesize": 59664,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/10/Joe-Avati-Hamilton-1920-x-930-px-300x145.png"
+          },
+          "large": {
+            "width": 1024,
+            "height": 496,
+            "mime-type": "image/png",
+            "filesize": 578662,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/10/Joe-Avati-Hamilton-1920-x-930-px-1024x496.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 31403,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/10/Joe-Avati-Hamilton-1920-x-930-px-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 372,
+            "mime-type": "image/png",
+            "filesize": 345870,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/10/Joe-Avati-Hamilton-1920-x-930-px-768x372.png"
+          },
+          "1536x1536": {
+            "width": 1536,
+            "height": 744,
+            "mime-type": "image/png",
+            "filesize": 1168297,
+            "url": "https://mcintyrepac.ca/wp-content/uploads/2026/10/Joe-Avati-Hamilton-1920-x-930-px-1536x744.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-10-29 20:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "10",
+        "day": "29",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-10-29 21:30:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "10",
+        "day": "29",
+        "hour": "21",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-10-30 00:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "10",
+        "day": "30",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-10-30 01:30:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "10",
+        "day": "30",
+        "hour": "01",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CAD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": true,
+      "featured": true,
+      "categories": [
+        {
+          "name": "Comedy",
+          "slug": "comedy",
+          "term_group": 0,
+          "term_taxonomy_id": 24,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 7,
+          "filter": "raw",
+          "id": 24,
+          "urls": {
+            "self": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories/24",
+            "collection": "https://mcintyrepac.ca/wp-json/tribe/events/v1/categories"
+          }
+        }
+      ],
+      "tags": [],
+      "venue": {
+        "id": 979,
+        "author": "5",
+        "status": "publish",
+        "date": "2023-06-05 18:59:08",
+        "date_utc": "2023-06-05 18:59:08",
+        "modified": "2023-08-10 20:10:11",
+        "modified_utc": "2023-08-10 20:10:11",
+        "url": "https://mcintyrepac.ca/venue/mcintyre-performing-arts-centre/",
+        "venue": "McIntyre Performing Arts Centre",
+        "slug": "mcintyre-performing-arts-centre",
+        "address": "135 Fennell Ave W",
+        "city": "Hamilton",
+        "country": "Canada",
+        "province": "ON",
+        "zip": "L9C 0E5",
+        "phone": "(905) 575-2231",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "mcintyrepac.ca?id=979",
+        "global_id_lineage": [
+          "mcintyrepac.ca?id=979"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": {
+        "_ecp_custom_2": {
+          "label": "Feature Options",
+          "value": "Homepage Slider Feature|Homepage Featured Events|Homepage Upcoming Events"
+        },
+        "_ecp_custom_5": {
+          "label": "Buy Tickets External URL",
+          "value": "https://ci.ovationtix.com/36734/production/1295362"
+        },
+        "_ecp_custom_10": {
+          "label": "Slideshow Title",
+          "value": "Joe Avati"
+        },
+        "_ecp_custom_12": {
+          "label": "Price Tier 1 Label",
+          "value": "Premium"
+        },
+        "_ecp_custom_13": {
+          "label": "Price Tier 1 Amount",
+          "value": "53.12"
+        }
+      },
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    }
+  ],
+  "rest_url": "https://mcintyrepac.ca/wp-json/tribe/events/v1/events/?page=1&per_page=50&start_date=2026-12-24 00:00:00&end_date=2028-12-25 23:59:59&status=publish",
+  "total": 7,
+  "total_pages": 1
+}

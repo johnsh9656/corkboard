@@ -1,0 +1,34 @@
+{
+    "name": "corkboard",
+    "private": true,
+    "description": "Live music shows in Hamilton, Ontario",
+    "license": "MIT",
+    "packageManager": "pnpm@12.30.1",
+    "engines": {
+        "node": ">=22"
+    },
+    "scripts": {
+        "typecheck": "pnpm -r --if-present typecheck",
+        "lint": "pnpm -r --if-present lint",
+        "test": "pnpm -r --if-present test",
+        "ingest": "pnpm --filter @corkboard/ingest ingest",
+        "ingest:fixtures": "pnpm --filter @corkboard/ingest fixtures",
+        "ingest:preview": "pnpm --filter @corkboard/ingest preview",
+        "db:start": "supabase start",
+        "db:stop": "supabase stop",
+        "db:status": "supabase status",
+        "db:reset": "supabase db reset",
+        "db:test": "supabase test db",
+        "db:types": "supabase gen types --lang typescript --schema public > packages/shared/src/db.ts",
+        "setup:legacy": "npm --prefix legacy/backend ci && npm --prefix legacy/frontend ci",
+        "dev:backend": "npm --prefix legacy/backend run dev",
+        "dev:app": "npm --prefix legacy/frontend run android",
+        "dev": "concurrently --names backend,app --prefix-colors blue,magenta --kill-others-on-fail \"pnpm dev:backend\" \"wait-on --timeout 120000 tcp:3000 && pnpm dev:app\""
+    },
+    "devDependencies": {
+        "concurrently": "^9.2.1",
+        "supabase": "^3.8.0",
+        "typescript": "^5.9.3",
+        "wait-on": "^9.0.1"
+    }
+}

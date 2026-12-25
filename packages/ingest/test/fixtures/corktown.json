@@ -1,0 +1,274 @@
+{
+  "events": [
+    {
+      "id": 1793,
+      "global_id": "corktownpub.ca?id=1793",
+      "global_id_lineage": [
+        "corktownpub.ca?id=1793"
+      ],
+      "author": "0",
+      "status": "publish",
+      "date": "2026-11-27 13:50:53",
+      "date_utc": "2026-11-27 18:50:53",
+      "modified": "2026-11-27 14:53:28",
+      "modified_utc": "2026-11-27 19:53:28",
+      "url": "https://corktownpub.ca/event/fur-nye-celebration/",
+      "rest_url": "https://corktownpub.ca/wp-json/tribe/events/v1/events/1793",
+      "title": "Fur! — NYE Celebration  —  Upstairs Stage",
+      "description": "",
+      "excerpt": "",
+      "slug": "fur-nye-celebration",
+      "image": {
+        "url": "https://corktownpub.ca/wp-content/uploads/2026/11/corktown_new_years_eve_123126.jpg",
+        "id": 1794,
+        "extension": "jpg",
+        "width": 1000,
+        "height": 1235,
+        "filesize": 227684,
+        "sizes": {
+          "medium": {
+            "width": 243,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 26412,
+            "url": "https://corktownpub.ca/wp-content/uploads/2026/11/corktown_new_years_eve_123126-243x300.jpg"
+          },
+          "large": {
+            "width": 829,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 202345,
+            "url": "https://corktownpub.ca/wp-content/uploads/2026/11/corktown_new_years_eve_123126-829x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 9280,
+            "url": "https://corktownpub.ca/wp-content/uploads/2026/11/corktown_new_years_eve_123126-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 948,
+            "mime-type": "image/jpeg",
+            "filesize": 180164,
+            "url": "https://corktownpub.ca/wp-content/uploads/2026/11/corktown_new_years_eve_123126-768x948.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-31 20:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-31 23:59:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "23",
+        "minutes": "59",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-01 01:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-01 04:59:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "04",
+        "minutes": "59",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://www.eventbrite.com/e/fur-new-years-eve-2027-tickets-2003692742932",
+      "show_map": false,
+      "show_map_link": false,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 1766,
+        "status": "publish",
+        "date": "2026-11-27 13:50:43",
+        "date_utc": "2026-11-27 18:50:43",
+        "modified": "2026-11-27 13:50:43",
+        "modified_utc": "2026-11-27 18:50:43",
+        "url": "https://corktownpub.ca/venue/the-corktown-pub/",
+        "venue": "The Corktown Pub",
+        "slug": "the-corktown-pub",
+        "address": "175 Young St",
+        "city": "Hamilton",
+        "country": "Canada",
+        "province": "ON",
+        "zip": "L8N 1V7",
+        "phone": "905-572-9242",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "corktownpub.ca?id=1766",
+        "global_id_lineage": [
+          "corktownpub.ca?id=1766"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 1791,
+      "global_id": "corktownpub.ca?id=1791",
+      "global_id_lineage": [
+        "corktownpub.ca?id=1791"
+      ],
+      "author": "0",
+      "status": "publish",
+      "date": "2026-11-27 13:50:52",
+      "date_utc": "2026-11-27 18:50:52",
+      "modified": "2026-11-27 14:53:28",
+      "modified_utc": "2026-11-27 19:53:28",
+      "url": "https://corktownpub.ca/event/nye-without-the-e-a-new-years-emo-night/",
+      "rest_url": "https://corktownpub.ca/wp-json/tribe/events/v1/events/1791",
+      "title": "NYE Without the E — A New Year&#8217;s Emo Night  —  Main Stage",
+      "description": "<p>Ring in 2027 with Emo Night North. A New Year&#8217;s Emo Night — NYE without the E. 19+.</p>",
+      "excerpt": "",
+      "slug": "nye-without-the-e-a-new-years-emo-night",
+      "image": {
+        "url": "https://corktownpub.ca/wp-content/uploads/2026/11/nye-emo-123126-1.jpg",
+        "id": 1792,
+        "extension": "jpg",
+        "width": 1000,
+        "height": 1000,
+        "filesize": 171396,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 18308,
+            "url": "https://corktownpub.ca/wp-content/uploads/2026/11/nye-emo-123126-1-300x300.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 5812,
+            "url": "https://corktownpub.ca/wp-content/uploads/2026/11/nye-emo-123126-1-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 768,
+            "mime-type": "image/jpeg",
+            "filesize": 116465,
+            "url": "https://corktownpub.ca/wp-content/uploads/2026/11/nye-emo-123126-1-768x768.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-31 21:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "21",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-31 23:59:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "23",
+        "minutes": "59",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-01 02:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-01 04:59:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "04",
+        "minutes": "59",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/nye-without-the-e-2027-corktown-pub-tickets/14445634",
+      "show_map": false,
+      "show_map_link": false,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 1766,
+        "status": "publish",
+        "date": "2026-11-27 13:50:43",
+        "date_utc": "2026-11-27 18:50:43",
+        "modified": "2026-11-27 13:50:43",
+        "modified_utc": "2026-11-27 18:50:43",
+        "url": "https://corktownpub.ca/venue/the-corktown-pub/",
+        "venue": "The Corktown Pub",
+        "slug": "the-corktown-pub",
+        "address": "175 Young St",
+        "city": "Hamilton",
+        "country": "Canada",
+        "province": "ON",
+        "zip": "L8N 1V7",
+        "phone": "905-572-9242",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "corktownpub.ca?id=1766",
+        "global_id_lineage": [
+          "corktownpub.ca?id=1766"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": []
+    }
+  ],
+  "rest_url": "https://corktownpub.ca/wp-json/tribe/events/v1/events/?page=1&per_page=50&start_date=2026-12-24 00:00:00&end_date=2028-12-25 23:59:59&status=publish",
+  "total": 2,
+  "total_pages": 1
+}

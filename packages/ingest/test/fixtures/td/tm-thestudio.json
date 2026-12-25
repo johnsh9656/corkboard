@@ -1,0 +1,2075 @@
+{
+  "_embedded": {
+    "events": [
+      {
+        "name": "Foreigner Meets Journey",
+        "type": "event",
+        "id": "1A8ZkfsGkd3GNY1",
+        "test": false,
+        "url": "https://www.ticketmaster.ca/foreigner-meets-journey-hamilton-ontario-01-23-2027/event/10006531D2323C0A",
+        "locale": "en-us",
+        "images": [
+          {
+            "ratio": "1_1",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_SOURCE",
+            "width": 2449,
+            "height": 2472,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_RETINA_PORTRAIT_16_9.jpg",
+            "width": 640,
+            "height": 360,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_ARTIST_PAGE_3_2.jpg",
+            "width": 305,
+            "height": 203,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_RETINA_PORTRAIT_3_2.jpg",
+            "width": 640,
+            "height": 427,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+            "width": 2048,
+            "height": 1152,
+            "fallback": false
+          },
+          {
+            "ratio": "4_3",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_CUSTOM.jpg",
+            "width": 305,
+            "height": 225,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_RECOMENDATION_16_9.jpg",
+            "width": 100,
+            "height": 56,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_TABLET_LANDSCAPE_16_9.jpg",
+            "width": 1024,
+            "height": 576,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_RETINA_LANDSCAPE_16_9.jpg",
+            "width": 1136,
+            "height": 639,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_EVENT_DETAIL_PAGE_16_9.jpg",
+            "width": 205,
+            "height": 115,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/6d5/b770b5f3-ee77-45e7-9dc0-3f095cd016d5_TABLET_LANDSCAPE_3_2.jpg",
+            "width": 1024,
+            "height": 683,
+            "fallback": false
+          }
+        ],
+        "dates": {
+          "start": {
+            "localDate": "2027-01-23",
+            "localTime": "20:00:00",
+            "dateTime": "2027-01-24T01:00:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "initialStartDate": {
+            "localDate": "2026-10-30",
+            "localTime": "20:00:00",
+            "dateTime": "2026-10-31T00:00:00Z"
+          },
+          "timezone": "America/Toronto",
+          "status": {
+            "code": "rescheduled"
+          },
+          "spanMultipleDays": false
+        },
+        "classifications": [
+          {
+            "primary": true,
+            "segment": {
+              "id": "KZFzniwnSyZfZ7v7nJ",
+              "name": "Music"
+            },
+            "genre": {
+              "id": "KnvZfZ7vAe6",
+              "name": "Undefined"
+            },
+            "subGenre": {
+              "id": "KZazBEonSMnZfZ7v6JI",
+              "name": "Undefined"
+            },
+            "type": {
+              "id": "KZAyXgnZfZ7v7l1",
+              "name": "Group"
+            },
+            "subType": {
+              "id": "KZFzBErXgnZfZ7vAAI",
+              "name": "Tribute Band"
+            },
+            "family": false
+          }
+        ],
+        "info": "Floor is General Admission seating!",
+        "pleaseNote": "Net Capacity: 550 All persons entering a OVG Hamilton venue 13 years of age and under must be accompanied by a companion 16 years of age or older. Children under the age of 2 years old, do not require a ticket but they must sit on a guardian's lap. For more information on TD Coliseum, FirstOntario Concert Hall, The Studio [CLICK HERE!](HTTP://WWW.FIRSTONTARIOCONCERTHALL.CA) Originally scheduled for October 30th 2026. Previously purchased tickets will be honoured for the new date.",
+        "ageRestrictions": {
+          "legalAgeEnforced": false
+        },
+        "nameOrigin": "custom",
+        "ticketTextLines": {
+          "en-us": {
+            "line6": "  SAT JAN 23 2027 8:00PM  ",
+            "line5": "      1 Summers Lane      ",
+            "line4": "        THE STUDIO        ",
+            "line3": "                          ",
+            "line2": " FOREIGNER MEETS JOURNEY  ",
+            "line1": "                          "
+          }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Studio",
+              "type": "venue",
+              "id": "KovZpa3Bie",
+              "test": false,
+              "url": "https://www.ticketmaster.ca/the-studio-tickets-hamilton/venue/131731",
+              "locale": "en-us",
+              "images": [
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dbimages/18934v.",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                }
+              ],
+              "postalCode": "L8P4Y2",
+              "timezone": "America/Toronto",
+              "city": {
+                "name": "Hamilton"
+              },
+              "state": {
+                "name": "Ontario",
+                "stateCode": "ON"
+              },
+              "country": {
+                "name": "Canada",
+                "countryCode": "CA"
+              },
+              "address": {
+                "line1": "1 Summers Lane"
+              },
+              "location": {
+                "longitude": "-79.87249240",
+                "latitude": "43.25623560"
+              },
+              "markets": [
+                {
+                  "name": " Hamilton & Area\"",
+                  "id": "102"
+                }
+              ],
+              "dmas": [
+                {
+                  "id": 501
+                },
+                {
+                  "id": 502
+                },
+                {
+                  "id": 503
+                },
+                {
+                  "id": 508
+                },
+                {
+                  "id": 509
+                },
+                {
+                  "id": 510
+                },
+                {
+                  "id": 511
+                },
+                {
+                  "id": 527
+                }
+              ],
+              "social": {
+                "twitter": {
+                  "handle": "@HECFI_fans"
+                }
+              },
+              "boxOfficeInfo": {
+                "phoneNumberDetail": "905-546-3100",
+                "openHoursDetail": "The Box Office is open on the day of an event only, 90 minutes prior to show time and will remain open until 30 minutes after curtain.",
+                "acceptedPaymentDetail": "Visa, American Express, MasterCard and debit. We do not accept cash or cheques.",
+                "willCallDetail": "WILL CALL OPENS: 1 hour prior to event time. DOORS OPEN: 1 hour prior to event time (Varies by Event)."
+              },
+              "parkingDetail": "Underground parking is available at the Theatre. Enter from Summer's Lane or King Street.",
+              "accessibleSeatingDetail": "Main floor of the theatre is fully accessible. Washrooms and facilities are fully accessible.",
+              "generalInfo": {
+                "generalRule": "No outside food or beverages permitted in the building. No smoking in the building. No video cameras.",
+                "childRule": "Unless otherwise noted, Children under 2 years of age are free but must sit on a guardian's lap. Children's \"Booster\" seats are NOT available. All persons entering The Studio must be 14 years of age or older or otherwise accompanied by a companion 16 years of age or older."
+              },
+              "upcomingEvents": {
+                "ticketmaster": 13,
+                "_total": 13,
+                "_filtered": 0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "REVISITED - The ABBA Tribute",
+        "type": "event",
+        "id": "177Zv0G65l1fmZh",
+        "test": false,
+        "url": "https://www.ticketmaster.ca/revisited-the-abba-tribute-hamilton-ontario-03-06-2027/event/100064BACA52E01B",
+        "locale": "en-us",
+        "images": [
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_ARTIST_PAGE_3_2.jpg",
+            "width": 305,
+            "height": 203,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_TABLET_LANDSCAPE_3_2.jpg",
+            "width": 1024,
+            "height": 683,
+            "fallback": false
+          },
+          {
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_SOURCE",
+            "width": 2197,
+            "height": 1152,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_EVENT_DETAIL_PAGE_16_9.jpg",
+            "width": 205,
+            "height": 115,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_RETINA_PORTRAIT_16_9.jpg",
+            "width": 640,
+            "height": 360,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_RETINA_PORTRAIT_3_2.jpg",
+            "width": 640,
+            "height": 427,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+            "width": 2048,
+            "height": 1152,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_TABLET_LANDSCAPE_16_9.jpg",
+            "width": 1024,
+            "height": 576,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_RECOMENDATION_16_9.jpg",
+            "width": 100,
+            "height": 56,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_RETINA_LANDSCAPE_16_9.jpg",
+            "width": 1136,
+            "height": 639,
+            "fallback": false
+          },
+          {
+            "ratio": "4_3",
+            "url": "https://s1.ticketm.net/dam/e/1dd/335b74d4-e16b-48ea-b912-09dfecc031dd_CUSTOM.jpg",
+            "width": 305,
+            "height": 225,
+            "fallback": false
+          }
+        ],
+        "dates": {
+          "start": {
+            "localDate": "2027-03-06",
+            "localTime": "19:30:00",
+            "dateTime": "2027-03-07T00:30:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "timezone": "America/Toronto",
+          "status": {
+            "code": "onsale"
+          },
+          "spanMultipleDays": false
+        },
+        "classifications": [
+          {
+            "primary": true,
+            "segment": {
+              "id": "KZFzniwnSyZfZ7v7nJ",
+              "name": "Music"
+            },
+            "genre": {
+              "id": "KnvZfZ7vAe6",
+              "name": "Undefined"
+            },
+            "subGenre": {
+              "id": "KZazBEonSMnZfZ7v6JI",
+              "name": "Undefined"
+            },
+            "type": {
+              "id": "KZAyXgnZfZ7v7l1",
+              "name": "Group"
+            },
+            "subType": {
+              "id": "KZFzBErXgnZfZ7vAAI",
+              "name": "Tribute Band"
+            },
+            "family": false
+          }
+        ],
+        "pleaseNote": "Net Capacity: 398 All persons entering a OVG Hamilton venue 13 years of age and under must be accompanied by a companion 16 years of age or older. Children under the age of 2 years old, do not require a ticket but they must sit on a guardian's lap. For more information on FirstOntario Concert Hall and The Studio visit www.firstontarioconcerthall.ca",
+        "ageRestrictions": {
+          "legalAgeEnforced": false
+        },
+        "nameOrigin": "primaryAttraction",
+        "ticketTextLines": {
+          "en-us": {
+            "line6": " SAT MAR 06 2027 7:30 PM  ",
+            "line5": "      1 SUMMERS LANE      ",
+            "line4": "        THE STUDIO        ",
+            "line3": "     LEADING TRIBUTE      ",
+            "line2": "     NORTH AMERICA'S      ",
+            "line1": "      ABBA REVISITED      "
+          }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Studio",
+              "type": "venue",
+              "id": "KovZpa3Bie",
+              "test": false,
+              "url": "https://www.ticketmaster.ca/the-studio-tickets-hamilton/venue/131731",
+              "locale": "en-us",
+              "images": [
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dbimages/18934v.",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                }
+              ],
+              "postalCode": "L8P4Y2",
+              "timezone": "America/Toronto",
+              "city": {
+                "name": "Hamilton"
+              },
+              "state": {
+                "name": "Ontario",
+                "stateCode": "ON"
+              },
+              "country": {
+                "name": "Canada",
+                "countryCode": "CA"
+              },
+              "address": {
+                "line1": "1 Summers Lane"
+              },
+              "location": {
+                "longitude": "-79.87249240",
+                "latitude": "43.25623560"
+              },
+              "markets": [
+                {
+                  "name": " Hamilton & Area\"",
+                  "id": "102"
+                }
+              ],
+              "dmas": [
+                {
+                  "id": 501
+                },
+                {
+                  "id": 502
+                },
+                {
+                  "id": 503
+                },
+                {
+                  "id": 508
+                },
+                {
+                  "id": 509
+                },
+                {
+                  "id": 510
+                },
+                {
+                  "id": 511
+                },
+                {
+                  "id": 527
+                }
+              ],
+              "social": {
+                "twitter": {
+                  "handle": "@HECFI_fans"
+                }
+              },
+              "boxOfficeInfo": {
+                "phoneNumberDetail": "905-546-3100",
+                "openHoursDetail": "The Box Office is open on the day of an event only, 90 minutes prior to show time and will remain open until 30 minutes after curtain.",
+                "acceptedPaymentDetail": "Visa, American Express, MasterCard and debit. We do not accept cash or cheques.",
+                "willCallDetail": "WILL CALL OPENS: 1 hour prior to event time. DOORS OPEN: 1 hour prior to event time (Varies by Event)."
+              },
+              "parkingDetail": "Underground parking is available at the Theatre. Enter from Summer's Lane or King Street.",
+              "accessibleSeatingDetail": "Main floor of the theatre is fully accessible. Washrooms and facilities are fully accessible.",
+              "generalInfo": {
+                "generalRule": "No outside food or beverages permitted in the building. No smoking in the building. No video cameras.",
+                "childRule": "Unless otherwise noted, Children under 2 years of age are free but must sit on a guardian's lap. Children's \"Booster\" seats are NOT available. All persons entering The Studio must be 14 years of age or older or otherwise accompanied by a companion 16 years of age or older."
+              },
+              "upcomingEvents": {
+                "ticketmaster": 13,
+                "_total": 13,
+                "_filtered": 0
+              }
+            }
+          ],
+          "attractions": [
+            {
+              "name": "REVISITED - The ABBA Tribute",
+              "type": "attraction",
+              "id": "K8vZ917_Yw0",
+              "test": false,
+              "url": "https://www.ticketmaster.com/revisited-the-abba-tribute-tickets/artist/2834009",
+              "locale": "en-us",
+              "externalLinks": {
+                "musicbrainz": [
+                  {
+                    "id": "2f0d3453-b18f-45f1-9122-6cc64b02be26",
+                    "url": "https://musicbrainz.org/artist/2f0d3453-b18f-45f1-9122-6cc64b02be26"
+                  }
+                ]
+              },
+              "images": [
+                {
+                  "ratio": "4_3",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_CUSTOM.jpg",
+                  "width": 305,
+                  "height": 225,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_ARTIST_PAGE_3_2.jpg",
+                  "width": 305,
+                  "height": 203,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_TABLET_LANDSCAPE_3_2.jpg",
+                  "width": 1024,
+                  "height": 683,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_RETINA_PORTRAIT_3_2.jpg",
+                  "width": 640,
+                  "height": 427,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+                  "width": 2048,
+                  "height": 1152,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_RECOMENDATION_16_9.jpg",
+                  "width": 100,
+                  "height": 56,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_EVENT_DETAIL_PAGE_16_9.jpg",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_SOURCE",
+                  "width": 2426,
+                  "height": 1365,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_RETINA_LANDSCAPE_16_9.jpg",
+                  "width": 1136,
+                  "height": 639,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_RETINA_PORTRAIT_16_9.jpg",
+                  "width": 640,
+                  "height": 360,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/c1c/14574f9f-c0b0-4902-a05c-9b9cafbd6c1c_TABLET_LANDSCAPE_16_9.jpg",
+                  "width": 1024,
+                  "height": 576,
+                  "fallback": false
+                }
+              ],
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": {
+                    "id": "KZFzniwnSyZfZ7v7nJ",
+                    "name": "Music"
+                  },
+                  "genre": {
+                    "id": "KnvZfZ7vAe6",
+                    "name": "Undefined"
+                  },
+                  "subGenre": {
+                    "id": "KZazBEonSMnZfZ7v6JI",
+                    "name": "Undefined"
+                  },
+                  "type": {
+                    "id": "KZAyXgnZfZ7v7l1",
+                    "name": "Group"
+                  },
+                  "subType": {
+                    "id": "KZFzBErXgnZfZ7vAAI",
+                    "name": "Tribute Band"
+                  },
+                  "family": false
+                }
+              ],
+              "upcomingEvents": {
+                "ticketmaster": 6,
+                "_total": 6,
+                "_filtered": 0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Desire - The International U2 Tribute Act",
+        "type": "event",
+        "id": "1AvZZ_bGkXmLJ1f",
+        "test": false,
+        "url": "https://www.ticketmaster.ca/desire-the-international-u2-tribute-act-hamilton-ontario-04-03-2027/event/1000658FAE7E6294",
+        "locale": "en-us",
+        "images": [
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_TABLET_LANDSCAPE_3_2.jpg",
+            "width": 1024,
+            "height": 683,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_RECOMENDATION_16_9.jpg",
+            "width": 100,
+            "height": 56,
+            "fallback": false
+          },
+          {
+            "ratio": "4_3",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_CUSTOM.jpg",
+            "width": 305,
+            "height": 225,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_EVENT_DETAIL_PAGE_16_9.jpg",
+            "width": 205,
+            "height": 115,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+            "width": 2048,
+            "height": 1152,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_RETINA_PORTRAIT_3_2.jpg",
+            "width": 640,
+            "height": 427,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_RETINA_LANDSCAPE_16_9.jpg",
+            "width": 1136,
+            "height": 639,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_ARTIST_PAGE_3_2.jpg",
+            "width": 305,
+            "height": 203,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_RETINA_PORTRAIT_16_9.jpg",
+            "width": 640,
+            "height": 360,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_TABLET_LANDSCAPE_16_9.jpg",
+            "width": 1024,
+            "height": 576,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_SOURCE",
+            "width": 2426,
+            "height": 1365,
+            "fallback": false
+          }
+        ],
+        "dates": {
+          "start": {
+            "localDate": "2027-04-03",
+            "localTime": "20:00:00",
+            "dateTime": "2027-04-04T00:00:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "timezone": "America/Toronto",
+          "status": {
+            "code": "onsale"
+          },
+          "spanMultipleDays": false
+        },
+        "classifications": [
+          {
+            "primary": true,
+            "segment": {
+              "id": "KZFzniwnSyZfZ7v7nJ",
+              "name": "Music"
+            },
+            "genre": {
+              "id": "KnvZfZ7vAe6",
+              "name": "Undefined"
+            },
+            "subGenre": {
+              "id": "KZazBEonSMnZfZ7v6JI",
+              "name": "Undefined"
+            },
+            "type": {
+              "id": "KZAyXgnZfZ7v7l1",
+              "name": "Group"
+            },
+            "subType": {
+              "id": "KZFzBErXgnZfZ7vAAI",
+              "name": "Tribute Band"
+            },
+            "family": false
+          }
+        ],
+        "info": "DESIRE ? The International U2 Tribute Act The Music. The Passion. The Experience. Get ready, Hamilton! DESIRE returns to The Studio for an electrifying night celebrating the music of one of the greatest rock bands of all time. Experience the pride, soul, spirit and sound of U2 through powerful live performances and a spectacular multimedia production. From The Joshua Tree to Achtung Baby and beyond, DESIRE brings U2's greatest hits and rare gems to life. More than a tribute concert ? it's a U2 experience!",
+        "pleaseNote": "Net Capacity: 264 All persons entering a OVG Hamilton venue 13 years of age and under must be accompanied by a companion 16 years of age or older. Children under the age of 2 years old, do not require a ticket but they must sit on a guardian's lap. For more information on Hamilton Arena, FirstOntario Concert Hall, The Studio [CLICK HERE!](HTTP://WWW.FIRSTONTARIOCONCERTHALL.CA)",
+        "ageRestrictions": {
+          "legalAgeEnforced": false
+        },
+        "nameOrigin": "custom",
+        "ticketTextLines": {
+          "en-us": {
+            "line6": " SAT APR 03 2027 8:00 PM  ",
+            "line5": "      1 SUMMERS LANE      ",
+            "line4": "        THE STUDIO        ",
+            "line3": " INTERNATIONAL U2 TRIBUTE ",
+            "line2": "          DESIRE          ",
+            "line1": "                          "
+          }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Studio",
+              "type": "venue",
+              "id": "KovZpa3Bie",
+              "test": false,
+              "url": "https://www.ticketmaster.ca/the-studio-tickets-hamilton/venue/131731",
+              "locale": "en-us",
+              "images": [
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dbimages/18934v.",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                }
+              ],
+              "postalCode": "L8P4Y2",
+              "timezone": "America/Toronto",
+              "city": {
+                "name": "Hamilton"
+              },
+              "state": {
+                "name": "Ontario",
+                "stateCode": "ON"
+              },
+              "country": {
+                "name": "Canada",
+                "countryCode": "CA"
+              },
+              "address": {
+                "line1": "1 Summers Lane"
+              },
+              "location": {
+                "longitude": "-79.87249240",
+                "latitude": "43.25623560"
+              },
+              "markets": [
+                {
+                  "name": " Hamilton & Area\"",
+                  "id": "102"
+                }
+              ],
+              "dmas": [
+                {
+                  "id": 501
+                },
+                {
+                  "id": 502
+                },
+                {
+                  "id": 503
+                },
+                {
+                  "id": 508
+                },
+                {
+                  "id": 509
+                },
+                {
+                  "id": 510
+                },
+                {
+                  "id": 511
+                },
+                {
+                  "id": 527
+                }
+              ],
+              "social": {
+                "twitter": {
+                  "handle": "@HECFI_fans"
+                }
+              },
+              "boxOfficeInfo": {
+                "phoneNumberDetail": "905-546-3100",
+                "openHoursDetail": "The Box Office is open on the day of an event only, 90 minutes prior to show time and will remain open until 30 minutes after curtain.",
+                "acceptedPaymentDetail": "Visa, American Express, MasterCard and debit. We do not accept cash or cheques.",
+                "willCallDetail": "WILL CALL OPENS: 1 hour prior to event time. DOORS OPEN: 1 hour prior to event time (Varies by Event)."
+              },
+              "parkingDetail": "Underground parking is available at the Theatre. Enter from Summer's Lane or King Street.",
+              "accessibleSeatingDetail": "Main floor of the theatre is fully accessible. Washrooms and facilities are fully accessible.",
+              "generalInfo": {
+                "generalRule": "No outside food or beverages permitted in the building. No smoking in the building. No video cameras.",
+                "childRule": "Unless otherwise noted, Children under 2 years of age are free but must sit on a guardian's lap. Children's \"Booster\" seats are NOT available. All persons entering The Studio must be 14 years of age or older or otherwise accompanied by a companion 16 years of age or older."
+              },
+              "upcomingEvents": {
+                "ticketmaster": 13,
+                "_total": 13,
+                "_filtered": 0
+              }
+            }
+          ],
+          "attractions": [
+            {
+              "name": "Desire - International U2 Tribute",
+              "type": "attraction",
+              "id": "K8vZ9174_rV",
+              "test": false,
+              "url": "https://www.ticketmaster.com/desire-international-u2-tribute-tickets/artist/2605386",
+              "locale": "en-us",
+              "externalLinks": {
+                "musicbrainz": [
+                  {
+                    "id": "1dd53061-c1e7-4184-a82f-83f569e0cf71",
+                    "url": "https://musicbrainz.org/artist/1dd53061-c1e7-4184-a82f-83f569e0cf71"
+                  }
+                ]
+              },
+              "images": [
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_TABLET_LANDSCAPE_3_2.jpg",
+                  "width": 1024,
+                  "height": 683,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_RECOMENDATION_16_9.jpg",
+                  "width": 100,
+                  "height": 56,
+                  "fallback": false
+                },
+                {
+                  "ratio": "4_3",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_CUSTOM.jpg",
+                  "width": 305,
+                  "height": 225,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_EVENT_DETAIL_PAGE_16_9.jpg",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+                  "width": 2048,
+                  "height": 1152,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_RETINA_PORTRAIT_3_2.jpg",
+                  "width": 640,
+                  "height": 427,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_RETINA_LANDSCAPE_16_9.jpg",
+                  "width": 1136,
+                  "height": 639,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_ARTIST_PAGE_3_2.jpg",
+                  "width": 305,
+                  "height": 203,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_RETINA_PORTRAIT_16_9.jpg",
+                  "width": 640,
+                  "height": 360,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_TABLET_LANDSCAPE_16_9.jpg",
+                  "width": 1024,
+                  "height": 576,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/3e0/94215205-0a4d-48f4-a9a2-08024f2463e0_SOURCE",
+                  "width": 2426,
+                  "height": 1365,
+                  "fallback": false
+                }
+              ],
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": {
+                    "id": "KZFzniwnSyZfZ7v7nJ",
+                    "name": "Music"
+                  },
+                  "genre": {
+                    "id": "KnvZfZ7vAe6",
+                    "name": "Undefined"
+                  },
+                  "subGenre": {
+                    "id": "KZazBEonSMnZfZ7v6JI",
+                    "name": "Undefined"
+                  },
+                  "type": {
+                    "id": "KZAyXgnZfZ7v7l1",
+                    "name": "Group"
+                  },
+                  "subType": {
+                    "id": "KZFzBErXgnZfZ7vAAI",
+                    "name": "Tribute Band"
+                  },
+                  "family": false
+                }
+              ],
+              "upcomingEvents": {
+                "ticketmaster": 1,
+                "_total": 1,
+                "_filtered": 0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Dominic Miller - The Shape of My Heart",
+        "type": "event",
+        "id": "1AvZZ_9GkSiQcnJ",
+        "test": false,
+        "url": "https://www.ticketmaster.ca/dominic-miller-the-shape-of-my-hamilton-ontario-05-08-2027/event/1000657CEC6ADAA6",
+        "locale": "en-us",
+        "images": [
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_EVENT_DETAIL_PAGE_16_9.jpg",
+            "width": 205,
+            "height": 115,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_RETINA_LANDSCAPE_16_9.jpg",
+            "width": 1136,
+            "height": 639,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_TABLET_LANDSCAPE_16_9.jpg",
+            "width": 1024,
+            "height": 576,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_ARTIST_PAGE_3_2.jpg",
+            "width": 305,
+            "height": 203,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_RECOMENDATION_16_9.jpg",
+            "width": 100,
+            "height": 56,
+            "fallback": false
+          },
+          {
+            "ratio": "4_3",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_CUSTOM.jpg",
+            "width": 305,
+            "height": 225,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_TABLET_LANDSCAPE_3_2.jpg",
+            "width": 1024,
+            "height": 683,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_RETINA_PORTRAIT_16_9.jpg",
+            "width": 640,
+            "height": 360,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_SOURCE",
+            "width": 6000,
+            "height": 4000,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+            "width": 2048,
+            "height": 1152,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_RETINA_PORTRAIT_3_2.jpg",
+            "width": 640,
+            "height": 427,
+            "fallback": false
+          }
+        ],
+        "dates": {
+          "start": {
+            "localDate": "2027-05-08",
+            "localTime": "19:00:00",
+            "dateTime": "2027-05-08T23:00:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "timezone": "America/Toronto",
+          "status": {
+            "code": "onsale"
+          },
+          "spanMultipleDays": false
+        },
+        "classifications": [
+          {
+            "primary": true,
+            "segment": {
+              "id": "KZFzniwnSyZfZ7v7nJ",
+              "name": "Music"
+            },
+            "genre": {
+              "id": "KnvZfZ7vAeA",
+              "name": "Rock"
+            },
+            "subGenre": {
+              "id": "KZazBEonSMnZfZ7v6F1",
+              "name": "Pop"
+            },
+            "type": {
+              "id": "KZAyXgnZfZ7v7nI",
+              "name": "Undefined"
+            },
+            "subType": {
+              "id": "KZFzBErXgnZfZ7v7lJ",
+              "name": "Undefined"
+            },
+            "family": false
+          }
+        ],
+        "pleaseNote": "Net Capacity: 398 All persons entering a OVG Hamilton venue 13 years of age and under must be accompanied by a companion 16 years of age or older. Children under the age of 2 years old, do not require a ticket but they must sit on a guardian's lap. For more information on Hamilton Arena, FirstOntario Concert Hall, The Studio visit www.firstontarioconcerthall.ca",
+        "ageRestrictions": {
+          "legalAgeEnforced": false
+        },
+        "nameOrigin": "custom",
+        "ticketTextLines": {
+          "en-us": {
+            "line6": " SAT MAY 08 2027 7:00 PM  ",
+            "line5": "      1 SUMMERS LANE      ",
+            "line4": "        THE STUDIO        ",
+            "line3": "  THE SHAPE OF MY HEART   ",
+            "line2": "      Dominic Miller      ",
+            "line1": "  SHEEP.CO ENT. PRESENTS  "
+          }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Studio",
+              "type": "venue",
+              "id": "KovZpa3Bie",
+              "test": false,
+              "url": "https://www.ticketmaster.ca/the-studio-tickets-hamilton/venue/131731",
+              "locale": "en-us",
+              "images": [
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dbimages/18934v.",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                }
+              ],
+              "postalCode": "L8P4Y2",
+              "timezone": "America/Toronto",
+              "city": {
+                "name": "Hamilton"
+              },
+              "state": {
+                "name": "Ontario",
+                "stateCode": "ON"
+              },
+              "country": {
+                "name": "Canada",
+                "countryCode": "CA"
+              },
+              "address": {
+                "line1": "1 Summers Lane"
+              },
+              "location": {
+                "longitude": "-79.87249240",
+                "latitude": "43.25623560"
+              },
+              "markets": [
+                {
+                  "name": " Hamilton & Area\"",
+                  "id": "102"
+                }
+              ],
+              "dmas": [
+                {
+                  "id": 501
+                },
+                {
+                  "id": 502
+                },
+                {
+                  "id": 503
+                },
+                {
+                  "id": 508
+                },
+                {
+                  "id": 509
+                },
+                {
+                  "id": 510
+                },
+                {
+                  "id": 511
+                },
+                {
+                  "id": 527
+                }
+              ],
+              "social": {
+                "twitter": {
+                  "handle": "@HECFI_fans"
+                }
+              },
+              "boxOfficeInfo": {
+                "phoneNumberDetail": "905-546-3100",
+                "openHoursDetail": "The Box Office is open on the day of an event only, 90 minutes prior to show time and will remain open until 30 minutes after curtain.",
+                "acceptedPaymentDetail": "Visa, American Express, MasterCard and debit. We do not accept cash or cheques.",
+                "willCallDetail": "WILL CALL OPENS: 1 hour prior to event time. DOORS OPEN: 1 hour prior to event time (Varies by Event)."
+              },
+              "parkingDetail": "Underground parking is available at the Theatre. Enter from Summer's Lane or King Street.",
+              "accessibleSeatingDetail": "Main floor of the theatre is fully accessible. Washrooms and facilities are fully accessible.",
+              "generalInfo": {
+                "generalRule": "No outside food or beverages permitted in the building. No smoking in the building. No video cameras.",
+                "childRule": "Unless otherwise noted, Children under 2 years of age are free but must sit on a guardian's lap. Children's \"Booster\" seats are NOT available. All persons entering The Studio must be 14 years of age or older or otherwise accompanied by a companion 16 years of age or older."
+              },
+              "upcomingEvents": {
+                "ticketmaster": 13,
+                "_total": 13,
+                "_filtered": 0
+              }
+            }
+          ],
+          "attractions": [
+            {
+              "name": "Dominic Miller",
+              "type": "attraction",
+              "id": "K8vZ917pIB7",
+              "test": false,
+              "url": "https://www.ticketmaster.com/dominic-miller-tickets/artist/770664",
+              "locale": "en-us",
+              "externalLinks": {
+                "musicbrainz": [
+                  {
+                    "id": "b65c975f-4eaa-4bd4-9d10-704a80e92548",
+                    "url": "https://musicbrainz.org/artist/b65c975f-4eaa-4bd4-9d10-704a80e92548"
+                  }
+                ]
+              },
+              "images": [
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_EVENT_DETAIL_PAGE_16_9.jpg",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_RETINA_LANDSCAPE_16_9.jpg",
+                  "width": 1136,
+                  "height": 639,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_TABLET_LANDSCAPE_16_9.jpg",
+                  "width": 1024,
+                  "height": 576,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_ARTIST_PAGE_3_2.jpg",
+                  "width": 305,
+                  "height": 203,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_RECOMENDATION_16_9.jpg",
+                  "width": 100,
+                  "height": 56,
+                  "fallback": false
+                },
+                {
+                  "ratio": "4_3",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_CUSTOM.jpg",
+                  "width": 305,
+                  "height": 225,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_TABLET_LANDSCAPE_3_2.jpg",
+                  "width": 1024,
+                  "height": 683,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_RETINA_PORTRAIT_16_9.jpg",
+                  "width": 640,
+                  "height": 360,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_SOURCE",
+                  "width": 6000,
+                  "height": 4000,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+                  "width": 2048,
+                  "height": 1152,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/6d3/09338928-49f0-42f3-aa24-f563a15576d3_RETINA_PORTRAIT_3_2.jpg",
+                  "width": 640,
+                  "height": 427,
+                  "fallback": false
+                }
+              ],
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": {
+                    "id": "KZFzniwnSyZfZ7v7nJ",
+                    "name": "Music"
+                  },
+                  "genre": {
+                    "id": "KnvZfZ7vAeA",
+                    "name": "Rock"
+                  },
+                  "subGenre": {
+                    "id": "KZazBEonSMnZfZ7v6F1",
+                    "name": "Pop"
+                  },
+                  "type": {
+                    "id": "KZAyXgnZfZ7v7lt",
+                    "name": "Event Style"
+                  },
+                  "subType": {
+                    "id": "KZFzBErXgnZfZ7vAAv",
+                    "name": "Undefined"
+                  },
+                  "family": false
+                }
+              ],
+              "upcomingEvents": {
+                "ticketmaster": 3,
+                "_total": 3,
+                "_filtered": 0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Rumours - The Ultimate Fleetwood Mac Tribute Show",
+        "type": "event",
+        "id": "1AvZZ_oGknb7Eys",
+        "test": false,
+        "url": "https://www.ticketmaster.ca/rumours-the-ultimate-fleetwood-mac-tribute-hamilton-ontario-09-22-2027/event/1000651A98127E71",
+        "locale": "en-us",
+        "images": [
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_SOURCE",
+            "width": 2048,
+            "height": 1152,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_TABLET_LANDSCAPE_16_9.jpg",
+            "width": 1024,
+            "height": 576,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_RETINA_LANDSCAPE_16_9.jpg",
+            "width": 1136,
+            "height": 639,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_EVENT_DETAIL_PAGE_16_9.jpg",
+            "width": 205,
+            "height": 115,
+            "fallback": false
+          },
+          {
+            "ratio": "4_3",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_CUSTOM.jpg",
+            "width": 305,
+            "height": 225,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_RECOMENDATION_16_9.jpg",
+            "width": 100,
+            "height": 56,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_TABLET_LANDSCAPE_3_2.jpg",
+            "width": 1024,
+            "height": 683,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_ARTIST_PAGE_3_2.jpg",
+            "width": 305,
+            "height": 203,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_RETINA_PORTRAIT_3_2.jpg",
+            "width": 640,
+            "height": 427,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/256/5bd179e5-3993-4d1a-a271-aec565162256_RETINA_PORTRAIT_16_9.jpg",
+            "width": 640,
+            "height": 360,
+            "fallback": false
+          }
+        ],
+        "dates": {
+          "start": {
+            "localDate": "2027-09-22",
+            "localTime": "19:30:00",
+            "dateTime": "2027-09-22T23:30:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "timezone": "America/Toronto",
+          "status": {
+            "code": "onsale"
+          },
+          "spanMultipleDays": false
+        },
+        "classifications": [
+          {
+            "primary": true,
+            "segment": {
+              "id": "KZFzniwnSyZfZ7v7nJ",
+              "name": "Music"
+            },
+            "genre": {
+              "id": "KnvZfZ7vAe6",
+              "name": "Undefined"
+            },
+            "subGenre": {
+              "id": "KZazBEonSMnZfZ7v6JI",
+              "name": "Undefined"
+            },
+            "type": {
+              "id": "KZAyXgnZfZ7v7l1",
+              "name": "Group"
+            },
+            "subType": {
+              "id": "KZFzBErXgnZfZ7vAAI",
+              "name": "Tribute Band"
+            },
+            "family": false
+          }
+        ],
+        "pleaseNote": "Net Capacity: 398 All persons entering a OVG Hamilton venue 13 years of age and under must be accompanied by a companion 16 years of age or older. Children under the age of 2 years old, do not require a ticket but they must sit on a guardian's lap. For more information on Hamilton Arena, FirstOntario Concert Hall, The Studio visit www.firstontarioconcerthall.ca",
+        "ageRestrictions": {
+          "legalAgeEnforced": false
+        },
+        "nameOrigin": "primaryAttraction",
+        "ticketTextLines": {
+          "en-us": {
+            "line6": " WED SEP 22 2027 7:30 PM  ",
+            "line5": "        The Studio        ",
+            "line4": "       Tribute Show       ",
+            "line3": "The Ultimate Fleetwood Mac",
+            "line2": "         RUMOURS          ",
+            "line1": "VaughnCo Entertainment pre"
+          }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Studio",
+              "type": "venue",
+              "id": "KovZpa3Bie",
+              "test": false,
+              "url": "https://www.ticketmaster.ca/the-studio-tickets-hamilton/venue/131731",
+              "locale": "en-us",
+              "images": [
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dbimages/18934v.",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                }
+              ],
+              "postalCode": "L8P4Y2",
+              "timezone": "America/Toronto",
+              "city": {
+                "name": "Hamilton"
+              },
+              "state": {
+                "name": "Ontario",
+                "stateCode": "ON"
+              },
+              "country": {
+                "name": "Canada",
+                "countryCode": "CA"
+              },
+              "address": {
+                "line1": "1 Summers Lane"
+              },
+              "location": {
+                "longitude": "-79.87249240",
+                "latitude": "43.25623560"
+              },
+              "markets": [
+                {
+                  "name": " Hamilton & Area\"",
+                  "id": "102"
+                }
+              ],
+              "dmas": [
+                {
+                  "id": 501
+                },
+                {
+                  "id": 502
+                },
+                {
+                  "id": 503
+                },
+                {
+                  "id": 508
+                },
+                {
+                  "id": 509
+                },
+                {
+                  "id": 510
+                },
+                {
+                  "id": 511
+                },
+                {
+                  "id": 527
+                }
+              ],
+              "social": {
+                "twitter": {
+                  "handle": "@HECFI_fans"
+                }
+              },
+              "boxOfficeInfo": {
+                "phoneNumberDetail": "905-546-3100",
+                "openHoursDetail": "The Box Office is open on the day of an event only, 90 minutes prior to show time and will remain open until 30 minutes after curtain.",
+                "acceptedPaymentDetail": "Visa, American Express, MasterCard and debit. We do not accept cash or cheques.",
+                "willCallDetail": "WILL CALL OPENS: 1 hour prior to event time. DOORS OPEN: 1 hour prior to event time (Varies by Event)."
+              },
+              "parkingDetail": "Underground parking is available at the Theatre. Enter from Summer's Lane or King Street.",
+              "accessibleSeatingDetail": "Main floor of the theatre is fully accessible. Washrooms and facilities are fully accessible.",
+              "generalInfo": {
+                "generalRule": "No outside food or beverages permitted in the building. No smoking in the building. No video cameras.",
+                "childRule": "Unless otherwise noted, Children under 2 years of age are free but must sit on a guardian's lap. Children's \"Booster\" seats are NOT available. All persons entering The Studio must be 14 years of age or older or otherwise accompanied by a companion 16 years of age or older."
+              },
+              "upcomingEvents": {
+                "ticketmaster": 13,
+                "_total": 13,
+                "_filtered": 0
+              }
+            }
+          ],
+          "attractions": [
+            {
+              "name": "Rumours - The Ultimate Fleetwood Mac Tribute Show",
+              "type": "attraction",
+              "id": "K8vZ917p1u7",
+              "test": false,
+              "url": "https://www.ticketmaster.com/rumours-the-ultimate-fleetwood-mac-tribute-tickets/artist/2394772",
+              "locale": "en-us",
+              "externalLinks": {
+                "youtube": [
+                  {
+                    "url": "https://www.youtube.com/c/RumoursTributeShow"
+                  }
+                ],
+                "twitter": [
+                  {
+                    "url": "https://twitter.com/rumourstributes"
+                  }
+                ],
+                "facebook": [
+                  {
+                    "url": "https://www.facebook.com/rumourstributeshow"
+                  }
+                ],
+                "instagram": [
+                  {
+                    "url": "https://www.instagram.com/rumourstributeshow/"
+                  }
+                ],
+                "homepage": [
+                  {
+                    "url": "https://www.rumourstributeshow.com"
+                  }
+                ]
+              },
+              "images": [
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_TABLET_LANDSCAPE_3_2.jpg",
+                  "width": 1024,
+                  "height": 683,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+                  "width": 2048,
+                  "height": 1152,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_RETINA_LANDSCAPE_16_9.jpg",
+                  "width": 1136,
+                  "height": 639,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_TABLET_LANDSCAPE_16_9.jpg",
+                  "width": 1024,
+                  "height": 576,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_ARTIST_PAGE_3_2.jpg",
+                  "width": 305,
+                  "height": 203,
+                  "fallback": false
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_RETINA_PORTRAIT_3_2.jpg",
+                  "width": 640,
+                  "height": 427,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_EVENT_DETAIL_PAGE_16_9.jpg",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_RECOMENDATION_16_9.jpg",
+                  "width": 100,
+                  "height": 56,
+                  "fallback": false
+                },
+                {
+                  "ratio": "4_3",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_CUSTOM.jpg",
+                  "width": 305,
+                  "height": 225,
+                  "fallback": false
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/a/468/fac45e6f-6e30-471f-844e-9f736c183468_RETINA_PORTRAIT_16_9.jpg",
+                  "width": 640,
+                  "height": 360,
+                  "fallback": false
+                }
+              ],
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": {
+                    "id": "KZFzniwnSyZfZ7v7nJ",
+                    "name": "Music"
+                  },
+                  "genre": {
+                    "id": "KnvZfZ7vAe6",
+                    "name": "Undefined"
+                  },
+                  "subGenre": {
+                    "id": "KZazBEonSMnZfZ7v6JI",
+                    "name": "Undefined"
+                  },
+                  "type": {
+                    "id": "KZAyXgnZfZ7v7l1",
+                    "name": "Group"
+                  },
+                  "subType": {
+                    "id": "KZFzBErXgnZfZ7vAAI",
+                    "name": "Tribute Band"
+                  },
+                  "family": false
+                }
+              ],
+              "upcomingEvents": {
+                "ticketmaster": 8,
+                "_total": 8,
+                "_filtered": 0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "MEATLOAF TRIBUTE",
+        "type": "event",
+        "id": "1AvZZ_9GkS0mjg5",
+        "test": false,
+        "url": "https://www.ticketmaster.ca/meatloaf-tribute-hamilton-ontario-10-16-2027/event/1000657CE4B9CD4B",
+        "locale": "en-us",
+        "images": [
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_TABLET_LANDSCAPE_16_9.jpg",
+            "width": 1024,
+            "height": 576,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_RETINA_PORTRAIT_3_2.jpg",
+            "width": 640,
+            "height": 427,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_RECOMENDATION_16_9.jpg",
+            "width": 100,
+            "height": 56,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_RETINA_LANDSCAPE_16_9.jpg",
+            "width": 1136,
+            "height": 639,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_ARTIST_PAGE_3_2.jpg",
+            "width": 305,
+            "height": 203,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_SOURCE",
+            "width": 2048,
+            "height": 1152,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_RETINA_PORTRAIT_16_9.jpg",
+            "width": 640,
+            "height": 360,
+            "fallback": false
+          },
+          {
+            "ratio": "4_3",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_CUSTOM.jpg",
+            "width": 305,
+            "height": 225,
+            "fallback": false
+          },
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_EVENT_DETAIL_PAGE_16_9.jpg",
+            "width": 205,
+            "height": 115,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/e/240/40c67bce-c0f7-4241-89b5-4face2491240_TABLET_LANDSCAPE_3_2.jpg",
+            "width": 1024,
+            "height": 683,
+            "fallback": false
+          }
+        ],
+        "dates": {
+          "start": {
+            "localDate": "2027-10-16",
+            "localTime": "19:30:00",
+            "dateTime": "2027-10-16T23:30:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "timezone": "America/Toronto",
+          "status": {
+            "code": "onsale"
+          },
+          "spanMultipleDays": false
+        },
+        "classifications": [
+          {
+            "primary": true,
+            "segment": {
+              "id": "KZFzniwnSyZfZ7v7nJ",
+              "name": "Music"
+            },
+            "genre": {
+              "id": "KnvZfZ7vAe6",
+              "name": "Undefined"
+            },
+            "subGenre": {
+              "id": "KZazBEonSMnZfZ7v6JI",
+              "name": "Undefined"
+            },
+            "type": {
+              "id": "KZAyXgnZfZ7v7l1",
+              "name": "Group"
+            },
+            "subType": {
+              "id": "KZFzBErXgnZfZ7vAAI",
+              "name": "Tribute Band"
+            },
+            "family": false
+          }
+        ],
+        "pleaseNote": "Net Capacity: 404 All persons entering a OVG Hamilton venue 13 years of age and under must be accompanied by a companion 16 years of age or older. Children under the age of 2 years old, do not require a ticket but they must sit on a guardian's lap. For more information on Hamilton Arena, FirstOntario Concert Hall, The Studio visit www.firstontarioconcerthall.ca",
+        "ageRestrictions": {
+          "legalAgeEnforced": false
+        },
+        "nameOrigin": "custom",
+        "ticketTextLines": {
+          "en-us": {
+            "line6": " SAT OCT 16 2027 7:30 PM  ",
+            "line5": "      1 SUMMERS LANE      ",
+            "line4": "        THE STUDIO        ",
+            "line3": "50 ANNIV. BAT OUT OF HELL ",
+            "line2": "     MEATLOAF TRIBUTE     ",
+            "line1": "      PETER YOUNG AS      "
+          }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Studio",
+              "type": "venue",
+              "id": "KovZpa3Bie",
+              "test": false,
+              "url": "https://www.ticketmaster.ca/the-studio-tickets-hamilton/venue/131731",
+              "locale": "en-us",
+              "images": [
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dbimages/18934v.",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": false
+                }
+              ],
+              "postalCode": "L8P4Y2",
+              "timezone": "America/Toronto",
+              "city": {
+                "name": "Hamilton"
+              },
+              "state": {
+                "name": "Ontario",
+                "stateCode": "ON"
+              },
+              "country": {
+                "name": "Canada",
+                "countryCode": "CA"
+              },
+              "address": {
+                "line1": "1 Summers Lane"
+              },
+              "location": {
+                "longitude": "-79.87249240",
+                "latitude": "43.25623560"
+              },
+              "markets": [
+                {
+                  "name": " Hamilton & Area\"",
+                  "id": "102"
+                }
+              ],
+              "dmas": [
+                {
+                  "id": 501
+                },
+                {
+                  "id": 502
+                },
+                {
+                  "id": 503
+                },
+                {
+                  "id": 508
+                },
+                {
+                  "id": 509
+                },
+                {
+                  "id": 510
+                },
+                {
+                  "id": 511
+                },
+                {
+                  "id": 527
+                }
+              ],
+              "social": {
+                "twitter": {
+                  "handle": "@HECFI_fans"
+                }
+              },
+              "boxOfficeInfo": {
+                "phoneNumberDetail": "905-546-3100",
+                "openHoursDetail": "The Box Office is open on the day of an event only, 90 minutes prior to show time and will remain open until 30 minutes after curtain.",
+                "acceptedPaymentDetail": "Visa, American Express, MasterCard and debit. We do not accept cash or cheques.",
+                "willCallDetail": "WILL CALL OPENS: 1 hour prior to event time. DOORS OPEN: 1 hour prior to event time (Varies by Event)."
+              },
+              "parkingDetail": "Underground parking is available at the Theatre. Enter from Summer's Lane or King Street.",
+              "accessibleSeatingDetail": "Main floor of the theatre is fully accessible. Washrooms and facilities are fully accessible.",
+              "generalInfo": {
+                "generalRule": "No outside food or beverages permitted in the building. No smoking in the building. No video cameras.",
+                "childRule": "Unless otherwise noted, Children under 2 years of age are free but must sit on a guardian's lap. Children's \"Booster\" seats are NOT available. All persons entering The Studio must be 14 years of age or older or otherwise accompanied by a companion 16 years of age or older."
+              },
+              "upcomingEvents": {
+                "ticketmaster": 13,
+                "_total": 13,
+                "_filtered": 0
+              }
+            }
+          ],
+          "attractions": [
+            {
+              "name": "Meatloaf Tribute Night",
+              "type": "attraction",
+              "id": "K8vZ9179KrV",
+              "test": false,
+              "url": "https://www.ticketmaster.com/meatloaf-tribute-night-tickets/artist/2526997",
+              "locale": "en-us",
+              "images": [
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_ARTIST_PAGE_3_2.jpg",
+                  "width": 305,
+                  "height": 203,
+                  "fallback": true
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_16_9.jpg",
+                  "width": 1024,
+                  "height": 576,
+                  "fallback": true
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+                  "width": 2048,
+                  "height": 1152,
+                  "fallback": true
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_LANDSCAPE_16_9.jpg",
+                  "width": 1136,
+                  "height": 639,
+                  "fallback": true
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_3_2.jpg",
+                  "width": 1024,
+                  "height": 683,
+                  "fallback": true
+                },
+                {
+                  "ratio": "4_3",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_CUSTOM.jpg",
+                  "width": 305,
+                  "height": 225,
+                  "fallback": true
+                },
+                {
+                  "ratio": "3_2",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_PORTRAIT_3_2.jpg",
+                  "width": 640,
+                  "height": 427,
+                  "fallback": true
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_EVENT_DETAIL_PAGE_16_9.jpg",
+                  "width": 205,
+                  "height": 115,
+                  "fallback": true
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_PORTRAIT_16_9.jpg",
+                  "width": 640,
+                  "height": 360,
+                  "fallback": true
+                },
+                {
+                  "ratio": "16_9",
+                  "url": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RECOMENDATION_16_9.jpg",
+                  "width": 100,
+                  "height": 56,
+                  "fallback": true
+                }
+              ],
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": {
+                    "id": "KZFzniwnSyZfZ7v7nJ",
+                    "name": "Music"
+                  },
+                  "genre": {
+                    "id": "KnvZfZ7vAe6",
+                    "name": "Undefined"
+                  },
+                  "subGenre": {
+                    "id": "KZazBEonSMnZfZ7v6JI",
+                    "name": "Undefined"
+                  },
+                  "type": {
+                    "id": "KZAyXgnZfZ7v7l1",
+                    "name": "Group"
+                  },
+                  "subType": {
+                    "id": "KZFzBErXgnZfZ7vAAI",
+                    "name": "Tribute Band"
+                  },
+                  "family": false
+                }
+              ],
+              "upcomingEvents": {
+                "ticketmaster": 1,
+                "_total": 1,
+                "_filtered": 0
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "page": {
+    "size": 100,
+    "totalElements": 6,
+    "totalPages": 1,
+    "number": 0
+  }
+}

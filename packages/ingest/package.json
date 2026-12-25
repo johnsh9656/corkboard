@@ -1,0 +1,25 @@
+{
+    "name": "@corkboard/ingest",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "description": "Venue scrapers: fetch, parse and write shows to Supabase",
+    "scripts": {
+        "ingest": "tsx src/cli.ts",
+        "fixtures": "tsx scripts/refresh-fixtures.ts",
+        "preview": "tsx scripts/preview.ts",
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run"
+    },
+    "dependencies": {
+        "@corkboard/shared": "workspace:*",
+        "@supabase/supabase-js": "^2.58.0",
+        "cheerio": "^1.1.2"
+    },
+    "devDependencies": {
+        "@types/node": "^24.10.0",
+        "tsx": "^4.20.6",
+        "typescript": "^5.9.3",
+        "vitest": "^3.2.4"
+    }
+}

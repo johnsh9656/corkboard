@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!env.example
+*.pem
+*.keystore
+*.jks
+google-services.json
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+.turbo/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+android/
+ios/
+*.apk
+*.aab
+*.ipa
+
+# Supabase CLI local state
+supabase/.branches/
+supabase/.temp/
+
+# Test output
+coverage/
+.nyc_output/
+packages/ingest/preview.html
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# AI assistant files (kept local)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+docs/roadmap.md
+docs/design.md
+docs/legacy-schema.md
+
+# IDE and tools
+.idea/
+.vscode/
+*.swp
+*.swo
+.github/modernize/
+
+# OS
+.DS_Store
+Thumbs.db

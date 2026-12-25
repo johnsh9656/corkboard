@@ -1,0 +1,12 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+# legacy/ is deliberately outside the workspace; it keeps its own npm installs.
+
+# React Native / Metro needs a flat node_modules. pnpm 10+ reads settings from
+# this file, not .npmrc (where npm would also warn about the unknown key).
+nodeLinker: hoisted
+
+# Dependencies allowed to run install scripts (pnpm blocks them by default).
+allowBuilds:
+  esbuild: true
